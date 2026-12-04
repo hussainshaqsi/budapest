@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Budapest Winter Week</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday travel, warm and a little festive
+   IDEA a Budapest winter travel journal: paprika-red covers, Zsolnay-green inks, ticket stubs
+   PICTURE the Parliament across the Danube at dusk with snow, then a real-coordinate map of the stops
+   COLOUR white ground, paprika red #b8322a dominant fields, Zsolnay green #1e5b4c support, lamp gold accent
+   TYPE Gloock + Instrument Sans; in Arabic, Noto Naskh Arabic + IBM Plex Sans Arabic
+   LAYOUT full-bleed dusk cover; red dashboard; map + panel; day pages with hanging times; stories; phone stacks with a menu button */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1816);--ink:light-dark(#171615,#ecebe6);--mut:light-dark(#5d5a55,#a8aca6);--red:light-dark(#b8322a,#e06a5a);--redbg:light-dark(#b8322a,#7d241d);--grn:light-dark(#1e5b4c,#78b9a3);--grnbg:light-dark(#1e5b4c,#14362e);--gold:#e7a93b;--tint:light-dark(#f3f6f4,#16221f);--line:light-dark(#dfe3e0,#2a3633);--card:light-dark(#ffffff,#132019);--fd:Gloock,Georgia,serif;--fb:"Instrument Sans",system-ui,sans-serif;--ls:-.02em;--lh:1.05}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[lang=ar]{--fd:"Noto Naskh Arabic","IBM Plex Sans Arabic",serif;--fb:"IBM Plex Sans Arabic",system-ui,sans-serif;--ls:0;--lh:1.35}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--fb);overflow-x:clip}
+h1,h2,h3{font-family:var(--fd);font-weight:400;line-height:var(--lh);letter-spacing:var(--ls);text-wrap:balance;margin:0}
+:root[lang=ar] h1,:root[lang=ar] h2,:root[lang=ar] h3{font-weight:700}
+h2{font-size:clamp(30px,4.4vw,50px)}h3{font-size:clamp(21px,2.4vw,28px)}
+a{color:inherit}p{margin:0 0 .8em}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.v{background:color-mix(in srgb,var(--grn) 16%,transparent);color:var(--grn)}.e{background:color-mix(in srgb,var(--gold) 24%,transparent);color:light-dark(#7a5210,#f0c76f)}
+button,.btn{font:600 15px/1.2 var(--fb);min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,g:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.stamp,.pic svg,.dpic svg{fill:currentColor}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="s-dome" viewBox="0 0 120 120"><rect x="20" y="70" width="80" height="42"/><rect x="10" y="50" width="18" height="62"/><path d="M10 50 19 34 28 50Z"/><rect x="92" y="50" width="18" height="62"/><path d="M92 50 101 34 110 50Z"/><rect x="40" y="50" width="40" height="20"/><path d="M36 52Q60 6 84 52Z"/><path d="M60 52V17Q74 26 84 52Z" fill="#000" opacity=".28"/><rect x="56" y="16" width="8" height="10"/><path d="M60 3v13M55 8h10" stroke="currentColor" stroke-width="2.5"/><path d="M53 112V98a7 7 0 0 1 14 0v14Z" style="fill:var(--bg)"/><rect x="100" y="50" width="10" height="62" fill="#000" opacity=".22"/></symbol>
+  <symbol id="s-bath" viewBox="0 0 120 120"><rect x="8" y="44" width="104" height="38"/><path d="M42 44Q60 14 78 44Z"/><path d="M60 44V22Q72 28 78 44Z" fill="#000" opacity=".25"/><g style="fill:var(--bg)"><path d="M18 74V62a4 4 0 0 1 8 0v12Z"/><path d="M32 74V62a4 4 0 0 1 8 0v12Z"/><path d="M80 74V62a4 4 0 0 1 8 0v12Z"/><path d="M94 74V62a4 4 0 0 1 8 0v12Z"/><path d="M54 82V64a6 6 0 0 1 12 0v18Z"/></g><rect x="2" y="86" width="116" height="26" rx="5" fill="#3a9fb3"/><path d="M8 96q6-4 12 0t12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0" stroke="#fff" stroke-width="2" fill="none" opacity=".7"/><path d="M28 38c-6-7 6-11 0-19M90 38c-6-7 6-11 0-19M60 12c-5-5 5-8 0-12" stroke="currentColor" stroke-width="2.5" fill="none" opacity=".45"/></symbol>
+  <symbol id="s-bastion" viewBox="0 0 120 120"><rect x="6" y="78" width="108" height="34"/><g style="fill:var(--bg)"><path d="M16 112V96a6 6 0 0 1 12 0v16Z"/><path d="M40 112V96a6 6 0 0 1 12 0v16Z"/><path d="M68 112V96a6 6 0 0 1 12 0v16Z"/><path d="M92 112V96a6 6 0 0 1 12 0v16Z"/></g><rect x="12" y="46" width="22" height="34"/><path d="M8 48 23 16 38 48Z"/><rect x="49" y="38" width="22" height="42"/><path d="M45 40 60 4 75 40Z"/><rect x="86" y="46" width="22" height="34"/><path d="M82 48 97 16 112 48Z"/><g fill="#000" opacity=".25"><path d="M23 16 38 48H23Z"/><path d="M60 4 75 40H60Z"/><path d="M97 16 112 48H97Z"/></g></symbol>
+  <symbol id="s-hall" viewBox="0 0 120 120"><path d="M8 62 60 18 112 62Z"/><path d="M60 18 112 62H60Z" fill="#000" opacity=".22"/><path d="M30 44 40 52 30 60 20 52ZM60 30 70 38 60 46 50 38ZM90 44 100 52 90 60 80 52ZM60 48 70 56 60 64 50 56Z" style="fill:var(--gold)" opacity=".85"/><rect x="12" y="62" width="96" height="50"/><path d="M44 112V86a16 16 0 0 1 32 0v26Z" style="fill:var(--bg)"/><rect x="4" y="52" width="12" height="60"/><rect x="104" y="52" width="12" height="60"/></symbol>
+  <symbol id="s-spire" viewBox="0 0 120 120"><path d="M4 112V78L20 64 36 78V112Z"/><path d="M84 112V82L100 68 116 82V112Z"/><rect x="44" y="54" width="32" height="58"/><path d="M42 56Q60 34 78 56Z"/><path d="M52 40Q60 22 68 40Z"/><rect x="56" y="38" width="8" height="6"/><path d="M60 22V4M55 9h10" stroke="currentColor" stroke-width="2.5"/><rect x="62" y="54" width="14" height="58" fill="#000" opacity=".22"/><path d="M54 112V96a6 6 0 0 1 12 0v16Z" style="fill:var(--bg)"/><circle cx="60" cy="72" r="6" style="fill:var(--bg)"/></symbol>
+  <symbol id="s-citadel" viewBox="0 0 120 120"><path d="M0 116Q56 58 120 116Z"/><rect x="18" y="74" width="84" height="16"/><path d="M18 74h8v-5h8v5h8v-5h8v5h20v-5h8v5h8v-5h8v5h8" stroke="currentColor" stroke-width="3" fill="none"/><rect x="56" y="38" width="8" height="36"/><path d="M60 38c-4-6-3-14 0-18 3 4 4 12 0 18Z"/><path d="M60 20c6-10 18-12 22-14-6 6-12 12-22 14Z"/><path d="M60 74 120 116H60Z" fill="#000" opacity=".2"/></symbol>
+  <symbol id="s-plane" viewBox="0 0 120 120"><path d="M8 66 104 30c8-3 12 4 6 9L76 62l-4 40-12 4-6-34-24 12-6 14-8 2 2-22-12-6Z"/><path d="M76 62 110 39c-4 6-20 16-34 23Z" fill="#000" opacity=".22"/></symbol>
+  <symbol id="s-glass" viewBox="0 0 120 120"><path d="M30 30h52v44a26 26 0 0 1-52 0Z"/><path d="M82 40h10a14 14 0 0 1 0 28H82" stroke="currentColor" stroke-width="7" fill="none"/><path d="M60 30h22v44a26 26 0 0 1-22 26Z" fill="#000" opacity=".22"/><path d="M40 22c-4-6 4-9 0-16M56 22c-4-6 4-9 0-16M72 22c-4-6 4-9 0-16" stroke="currentColor" stroke-width="2.5" fill="none" opacity=".5"/><rect x="24" y="106" width="64" height="6" rx="3"/></symbol>
+ </defs>
+</svg>
+
+<style>
+.cover{position:relative;background:#16302d;color:#fff;overflow:hidden}
+.cover .fig{min-height:clamp(420px,62vw,720px)}
+.cover-t{position:absolute;left:max(5vw,16px);top:clamp(28px,5vw,64px);max-width:min(560px,42%);z-index:2}
+.cover h1{font-size:clamp(44px,6.6vw,92px);line-height:calc(var(--lh) - .07)}
+.cover-t p{font-size:clamp(16px,1.5vw,19px);margin-top:14px;color:#f1e6dc;max-width:30em}
+.langsw{position:absolute;top:16px;right:max(5vw,16px);z-index:3;color:#fff;border-color:rgba(255,255,255,.7);background:rgba(10,25,23,.35);font-family:"IBM Plex Sans Arabic","Instrument Sans",sans-serif}
+.flake{animation:fall linear infinite}
+@keyframes fall{from{transform:translateY(-40px)}to{transform:translateY(780px)}}
+.nav{position:relative;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);max-width:1340px;margin:0 auto}
+.nav a{flex:none;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px}
+.nav a:hover{background:var(--tint)}
+.nav .d{color:var(--red)}
+.fab{display:none}
+@media(min-width:900px){.nav{position:sticky;top:0}}
+@media(max-width:899px){.fab{display:inline-flex;position:fixed;z-index:20;bottom:calc(16px + env(safe-area-inset-bottom,0px));inset-inline-end:16px;background:var(--red);color:#fff;border:0;border-radius:99px;box-shadow:0 4px 14px rgba(0,0,0,.25);padding:0 18px}}
+@media(max-width:700px){.cover-t{position:static;max-width:none;padding:68px 16px 0}.cover .fig{min-height:300px}.langsw{right:16px}}
+</style>
+<header class="cover" id="top">
+ <button class="langsw" id="lang" type="button">العربية</button>
+ <div class="cover-t">
+  <h1 data-t="h1">Budapest in the cold</h1>
+  <p data-t="sub">Seven winter days for four friends from Colmar: steaming baths, Advent markets, ruin bars and the Danube lit up at night.</p>
+ </div>
+ <div class="fig">
+  <svg id="hero" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration: the Hungarian Parliament across the Danube at dusk, with the Chain Bridge and falling snow">
+   <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12292a"/><stop offset=".55" stop-color="#3f5f5c"/><stop offset="1" stop-color="#e2a28a"/></linearGradient>
+    <linearGradient id="riv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4642"/><stop offset="1" stop-color="#0c1c1a"/></linearGradient>
+   </defs>
+   <rect width="1600" height="760" fill="url(#sky)"/>
+   <circle cx="1270" cy="140" r="34" fill="#f6efe2" opacity=".92"/>
+   <path d="M0 520V488h60v-14h50v20h40v-30h70v26h50v-12h60v28h60V478h50v42Z" fill="#2c4743"/>
+   <path d="M1240 520v-34h40v-18h60v26h50v-20h70v24h60v-14h80v36Z" fill="#2c4743"/>
+   <g fill="#0d2421" id="parl">
+    <rect x="440" y="455" width="800" height="67"/>
+    <rect x="800" y="382" width="100" height="74"/>
+    <path d="M788 384Q850 250 912 384Z"/>
+    <path d="M846 292 850 200 854 292Z"/>
+    <rect x="752" y="380" width="16" height="76"/><path d="M752 380 760 322 768 380Z"/>
+    <rect x="932" y="380" width="16" height="76"/><path d="M932 380 940 322 948 380Z"/>
+    <rect x="474" y="420" width="14" height="36"/><path d="M474 420 481 380 488 420Z"/>
+    <rect x="1192" y="420" width="14" height="36"/><path d="M1192 420 1199 380 1206 420Z"/>
+    <path d="M440 455 470 432H560L590 455Z"/><path d="M1090 455 1120 432H1210L1240 455Z"/>
+   </g>
+   <g id="pins" fill="#0d2421"></g>
+   <g id="wins" fill="#ffd27a"></g>
+   <rect y="520" width="1600" height="240" fill="url(#riv)"/>
+   <g id="refl" fill="#ffd27a" opacity=".35"></g>
+   <g fill="#0b1a18">
+    <path d="M980 640Q1200 600 1600 612V636Q1200 626 980 664Z" opacity=".9"/>
+    <rect x="1396" y="404" width="96" height="236"/>
+    <path d="M1424 640V560a20 20 0 0 1 40 0v80Z" fill="#2a4642"/>
+    <path d="M1390 404h108l-8-14H1398Z"/>
+   </g>
+   <path d="M1000 646Q1220 560 1404 412M1492 412Q1560 470 1600 500" stroke="#0b1a18" stroke-width="7" fill="none"/>
+   <path d="M1000 646Q1220 572 1404 424" stroke="#0b1a18" stroke-width="4" fill="none"/>
+   <g fill="#ffd27a"><circle cx="1080" cy="626" r="3.5"/><circle cx="1160" cy="618" r="3.5"/><circle cx="1240" cy="614" r="3.5"/><circle cx="1320" cy="612" r="3.5"/><circle cx="1540" cy="612" r="3.5"/></g>
+   <g id="snow" fill="#fff"></g>
+  </svg>
+ </div>
+</header>
+<nav class="nav" id="menu" aria-label="Sections"><div class="scroll">
+ <a href="#overview" data-t="n1">Overview</a><a href="#map" data-t="n2">Map</a><a class="d" href="#day1" data-t="n3">Day 1</a><a class="d" href="#day2">2</a><a class="d" href="#day3">3</a><a class="d" href="#day4">4</a><a class="d" href="#day5">5</a><a class="d" href="#day6">6</a><a class="d" href="#day7">7</a><a href="#stories" data-t="n4">Stories</a><a href="#practical" data-t="n5">Practical</a><a href="#summary" data-t="n6">Summary</a>
+</div></nav>
+<a class="btn fab" href="#menu" data-t="fab">Menu</a>
+
+<style>
+.dash{background:var(--redbg);color:#fff}
+.dash-g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.dash h2{margin-bottom:12px}
+.dash .lead{font-size:18px;color:#fbe9e5;max-width:34em}
+.count{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:18px 0 6px}
+.count b{font:400 clamp(60px,9vw,112px)/.9 Gloock,Georgia,serif}
+.count span{font-size:18px}
+.dep{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.dep label{font-weight:600}
+.dep input{font:16px var(--fb);min-height:44px;padding:0 12px;border-radius:10px;border:1.5px solid #fff;background:rgba(255,255,255,.12);color:#fff;color-scheme:dark}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:rgba(255,255,255,.25);border-radius:14px;overflow:hidden}
+.stats div{background:var(--redbg);padding:16px 18px}
+.stats b{display:block;font:400 clamp(24px,3vw,38px)/1.1 Gloock,Georgia,serif;white-space:nowrap}
+.stats small{font-size:14px;color:#fbe2dc}
+.legs{display:flex;flex-wrap:wrap;gap:6px 0;align-items:center;margin-top:22px;font-size:15px}
+.legs span{white-space:nowrap}.legs i{font-style:normal;opacity:.7;margin:0 8px}
+:root[dir=rtl] .legs i{transform:scaleX(-1)}
+.dash .chip.v{background:rgba(255,255,255,.18);color:#fff}.dash .chip.e{background:rgba(231,169,59,.3);color:#fff}
+@media(max-width:820px){.dash-g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.stats div{padding:14px}.stats b{font-size:clamp(20px,6.2vw,26px);white-space:normal}.legs{display:grid;gap:6px}.legs i{display:none}.legs span{white-space:normal;padding-inline-start:12px;border-inline-start:2px solid rgba(255,255,255,.5)}.dep input{flex:1 1 180px}}
+</style>
+<section class="band dash" id="overview"><div class="wrap dash-g">
+ <div>
+  <h2 data-t="dh">A week of steam, mulled wine and Danube light</h2>
+  <p class="lead" data-t="dl">Fly from Basel-Mulhouse, stay in the old Jewish Quarter, and spend six nights between Christmas markets, a thermal bath, Buda's castle hill and one day trip up the river.</p>
+  <div class="count"><b id="cd">–</b><span id="cdl">days until you leave</span></div>
+  <div class="dep"><label for="dep" data-t="depl">Departure date</label><input type="date" id="dep"><span id="depnote" style="font-size:14px;color:#fbe2dc"></span></div>
+  <div class="legs" aria-label="Transport overview"><span data-t="g1">Car to Basel-Mulhouse</span><i>→</i><span data-t="g2">Flight, about 1 h 45</span><i>→</i><span data-t="g3">Bus 100E into town</span><i>→</i><span data-t="g4">Metro, trams and feet</span><i>→</i><span data-t="g5">HÉV train to Szentendre</span></div>
+ </div>
+ <div>
+  <div class="stats">
+   <div><b data-t="s1">7 days</b><small data-t="s1s">6 nights, Day 1 to Day 7</small></div>
+   <div><b id="nstops">–</b><small data-t="s2s">places on the plan</small></div>
+   <div><b class="num">€450–620</b><small data-t="s3s">per person, all in <span class="chip e">estimate</span></small></div>
+   <div><b class="num">€1,800–2,480</b><small data-t="s4s">for the four of you</small></div>
+   <div><b class="num" data-t="s5">3 to −2 °C</b><small data-t="s5s">December day/night average</small></div>
+   <div><b class="num">~15:50</b><small data-t="s6s">mid-December sunset</small></div>
+  </div>
+  <p style="font-size:14px;color:#fbe2dc;margin-top:12px" data-t="wx">The weather figures are long-term December averages, not a live forecast. This page can't load live data, so check <a href="https://www.met.hu/en/idojaras/elorejelzes/" style="color:#fff">met.hu</a> a few days before you leave. The <span class="chip v">verified</span> tags mark hours and prices checked against 2026 sources. The <span class="chip e">estimate</span> tags mark figures you should confirm.</p>
+ </div>
+</div></section>
+
+<style>
+.mapband{background:var(--grnbg);color:#fff}
+.map-g{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);margin-top:20px}
+.mapband .fig{min-height:560px;background:light-dark(#e9efe9,#0d211c);border-radius:16px;overflow:hidden;color:var(--ink)}
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.filt button{border-color:rgba(255,255,255,.5);color:#fff;flex:none}
+.filt button[aria-pressed=true]{background:#fff;color:var(--grnbg);border-color:#fff}
+.panel{background:var(--card);color:var(--ink);border-radius:16px;padding:22px;align-self:start}
+.panel h3{margin-bottom:6px}
+.panel .meta{color:var(--mut);font-size:15px;margin-bottom:12px}
+.panel .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.plist{list-style:none;margin:14px 0 0;padding:0;font-size:15px}
+.plist li{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line)}
+.plist button{min-height:44px;padding:0;border:0;font-weight:600;font-size:15px;text-align:start;justify-content:flex-start;text-decoration:underline;text-underline-offset:3px}
+.dot{flex:none;width:22px;height:22px;border-radius:50%;color:#fff;font:700 12px/22px var(--fb);text-align:center}
+#msvg,#msvg text{direction:ltr;unicode-bidi:normal}
+#msvg text{font:600 13px var(--fb);paint-order:stroke;stroke:light-dark(#e9efe9,#0d211c);stroke-width:4px}
+#map .mk{cursor:pointer}
+.m-bg{fill:light-dark(#e9efe9,#0d211c)}.m-riv{stroke:light-dark(#9cc7d3,#1f4d5a)}.m-isl{fill:light-dark(#cfe0cf,#1a3a2c)}.m-br{stroke:light-dark(#6b736e,#8fa39a)}.m-lb{fill:light-dark(#6b736e,#9fb3aa)}.m-big{fill:light-dark(#b9c4bc,#2f4a40)}.m-ring{stroke:light-dark(#fff,#0d211c)}
+@media(max-width:860px){.map-g{grid-template-columns:minmax(0,1fr)}.mapband .fig{min-height:min(68vh,520px)}}
+@media(max-width:600px){.filt{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:0 16px 6px;scroll-snap-type:x proximity}.filt button{scroll-snap-align:start}.panel{padding:18px}}
+</style>
+<section class="band mapband" id="map"><div class="wrap">
+ <h2 data-t="mh">Every stop, on the real map</h2>
+ <p style="max-width:40em;color:#d7ebe4;margin-top:10px" data-t="mp">Pins sit at their real GPS positions, and the river and bridges are simplified. Pick a day to see its route, then tap a pin for directions. Szentendre is 20 km upriver, off the top edge.</p>
+ <div class="filt" id="filt" role="group" aria-label="Show day"></div>
+ <div class="map-g">
+  <div class="fig" id="mapfig"><svg id="msvg" dir="ltr" role="img" aria-label="Map of Budapest with the trip's stops"></svg></div>
+  <div class="panel" id="panel" aria-live="polite"></div>
+ </div>
+</div></section>
+
+<style>
+.day{border-top:1px solid var(--line)}
+.day:nth-of-type(even){background:var(--tint)}
+.dhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+.dnum{font:400 clamp(56px,8vw,104px)/.9 var(--fd);color:var(--dc)}
+:root[lang=ar] .dnum{font-weight:700;line-height:1.2}
+.dhead h2{margin-top:10px}
+.ddate{font-weight:600;color:var(--mut);margin-top:8px}
+.stamp{width:clamp(72px,14vw,150px);height:clamp(72px,14vw,150px);color:var(--dc)}
+.tl{list-style:none;margin:28px 0 0;padding:0}
+.it{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 18px;padding:16px 0;border-top:1px solid var(--line)}
+.it .tm{font:400 26px/1 Gloock,Georgia,serif;color:var(--dc);white-space:nowrap;padding-top:4px}
+.it .tm small{display:block;font:500 13px var(--fb);color:var(--mut);margin-top:6px;white-space:normal}
+.ih{display:flex;gap:12px;align-items:flex-start}
+.ih input{flex:none;width:26px;height:26px;margin:4px 0 0;accent-color:var(--dc);cursor:pointer}
+.ih h3{font-size:clamp(21px,2.2vw,26px)}
+.it.done h3{text-decoration:line-through;text-decoration-thickness:2px;opacity:.6}
+.it .note{margin:6px 0 0;margin-inline-start:38px;max-width:46em}
+.flags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;margin-inline-start:38px}
+.fl{font-size:14px;font-weight:600;padding:4px 10px;border-radius:8px;background:var(--card);border:1px solid var(--line)}
+.fl.bad{border-color:var(--red);color:var(--red)}.fl.warn{border-color:#c98a14;color:light-dark(#8a5a00,#f0c76f)}
+.it details{margin:8px 0 0;margin-inline-start:38px}
+.it summary{cursor:pointer;font-weight:600;color:var(--grn);min-height:44px;display:inline-flex;align-items:center}
+.facts{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 14px;margin:6px 0 4px;font-size:15px}
+.facts dt{color:var(--mut)}.facts dd{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.links a,.links button{font-size:14px;border-width:1px;border-color:var(--line)}
+.leg{margin:0;margin-inline-start:38px;font-size:14px;color:var(--mut);padding-top:6px}
+.tweak{margin-top:22px;padding:16px 18px;border-radius:12px;background:var(--card);border:1.5px dashed var(--dc);max-width:58em}
+.tweak b{color:var(--dc)}
+@media(max-width:600px){.it{grid-template-columns:minmax(0,1fr)}.it .tm{font-size:22px;padding-bottom:8px}.it .tm small{display:inline;margin-inline-start:8px}.it .note,.flags,.it details,.leg{margin-inline-start:0}.facts{grid-template-columns:minmax(0,1fr);gap:2px}.facts dd{margin-bottom:8px}.links>*{flex:1 1 100%}.tweak{padding:14px}}
+</style>
+<main id="days"></main>
+
+<style>
+.stband{background:var(--ink);color:var(--bg)}
+.strow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,320px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;margin-top:22px}
+.sc{scroll-snap-align:start;border-radius:16px;overflow:hidden;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;text-align:start;border:0;padding:0;min-height:0;cursor:pointer;font:inherit;transition:transform .25s;justify-content:flex-start;align-items:stretch}
+.sc:hover{transform:translateY(-4px)}
+.sc>*{width:100%}
+.sc .pic{height:170px;display:grid;place-items:center;color:#fff}
+.sc .pic svg{width:110px;height:110px}
+.sc .tx{padding:16px 18px 20px}
+.sc h3{font-size:24px;margin-bottom:6px}
+.sc p{font-size:15px;color:var(--mut);margin:0}
+.stnav{display:flex;gap:8px;margin-top:6px}
+.stnav button{color:var(--bg)}
+dialog{border:0;border-radius:18px;padding:0;max-width:min(720px,94vw);width:100%;background:var(--bg);color:var(--ink);max-height:90vh}
+dialog::backdrop{background:rgba(10,20,18,.6)}
+.dpic{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:end;padding:26px;padding-inline-end:120px;color:#fff}
+.dpic svg{width:96px;height:96px}
+.dbody{padding:22px 26px 26px}
+.dbody h4{font:700 15px var(--fb);margin:18px 0 4px;color:var(--grn)}
+.dclose{position:absolute;top:12px;inset-inline-end:12px;background:var(--bg);color:var(--ink);z-index:2}
+@media(max-width:600px){.strow{grid-auto-columns:min(78vw,300px)}.sc .pic{height:130px}.sc .pic svg{width:84px;height:84px}dialog{max-width:100vw;width:100vw;max-height:100dvh;height:100dvh;margin:0;border-radius:0}.dpic{padding:64px 18px 18px;gap:14px}.dpic svg{width:60px;height:60px}.dbody{padding:16px 18px calc(28px + env(safe-area-inset-bottom,0px))}}
+</style>
+<section class="band stband" id="stories"><div class="wrap">
+ <h2 data-t="sh">Why each place is worth the cold</h2>
+ <p style="max-width:40em;opacity:.8;margin-top:10px" data-t="sp">Short stories behind the big stops: what to look for, where to take the photo, and a bit of history to tell the others.</p>
+ <div class="strow" id="strow"></div>
+ <div class="stnav"><button id="stp" data-t="prev">← Previous</button><button id="stn" data-t="next">Next →</button></div>
+</div></section>
+<dialog id="dlg" aria-labelledby="dt"><button class="dclose" id="dx">Close</button><div id="dc"></div></dialog>
+
+<style>
+.prac-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,32px);margin-top:26px}
+.prac-g section{border-top:3px solid var(--red);padding-top:14px}
+.prac-g h3{margin-bottom:10px}
+.prac-g ul{margin:0;padding-inline-start:1.1em}.prac-g li{margin-bottom:6px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:start;padding-block:8px;padding-inline:0 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:end;white-space:nowrap;padding-inline-end:0}
+td.n,.stats b.num{direction:ltr;unicode-bidi:isolate}:root[dir=rtl] td.n{text-align:left}:root[dir=rtl] .stats b.num{text-align:right}
+.hu{font-weight:700;color:var(--red)}
+@media(max-width:900px){.prac-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.prac-g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="practical"><div class="wrap">
+ <h2 data-t="ph">Practical things before you go</h2>
+ <div class="prac-g">
+  <section><h3 data-t="p1">Getting around</h3>
+   <table><tbody>
+    <tr><td data-t="t1">Single ride</td><td class="n">500 Ft <span class="chip v" data-t="cv">verified</span></td></tr>
+    <tr><td data-t="t2">24-hour travelcard</td><td class="n">2,750 Ft <span class="chip v" data-t="cv">verified</span></td></tr>
+    <tr><td data-t="t3">72-hour travelcard</td><td class="n">5,750 Ft <span class="chip v" data-t="cv">verified</span></td></tr>
+    <tr><td data-t="t4">7-day pass</td><td class="n">~6,900 Ft <span class="chip e" data-t="cc">check</span></td></tr>
+    <tr><td data-t="t5">Airport bus 100E</td><td class="n">2,200 Ft <span class="chip v" data-t="cv">verified</span></td></tr>
+   </tbody></table>
+   <p style="margin-top:10px;font-size:15px" data-t="tp">Travelcards don't cover the 100E airport bus. It runs around the clock to Deák Ferenc tér. Your Budapest pass covers the HÉV only as far as Békásmegyer, so buy an extension ticket for the last stretch to Szentendre. Everything is sold in the <b>BudapestGO</b> app.</p>
+  </section>
+  <section><h3 data-t="p2">Money and phones</h3>
+   <ul>
+    <li data-t="m1">Hungary uses the <b>forint (HUF)</b>. Roughly 380–400 Ft = €1 <span class="chip e">estimate</span>.</li>
+    <li data-t="m2">Cards work almost everywhere. If a card machine offers to charge you in euros, refuse and pay in forints, because the conversion rate is worse.</li>
+    <li data-t="m3">Use bank ATMs, not Euronet machines.</li>
+    <li data-t="m4">Plugs are the same as in France, and EU roaming applies.</li>
+    <li data-t="m5">Bring your European Health Insurance Card (<i>carte européenne d'assurance maladie</i>).</li>
+    <li data-t="m6">Emergency number: <b>112</b>.</li>
+   </ul>
+  </section>
+  <section><h3 data-t="p3">Pack and say</h3>
+   <ul>
+    <li data-t="k1">Swimsuit, flip-flops and a towel for Széchenyi.</li>
+    <li data-t="k2">Thermal layers, a hat and waterproof shoes. Expect days around 3 °C and nights below zero.</li>
+    <li data-t="k3">A small torch on your phone: it's dark before 16:00.</li>
+   </ul>
+   <p style="margin-top:12px" data-t="phr"><span class="hu">Szia</span> hi · <span class="hu">Köszönöm</span> thank you · <span class="hu">Egészségedre!</span> cheers · <span class="hu">Kérek egy forralt bort</span> a mulled wine, please</p>
+  </section>
+ </div>
+</div></section>
+
+<style>
+.sum{background:var(--redbg);color:#fff}
+.sum-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:20px}
+.sum table td,.sum table th{border-color:rgba(255,255,255,.25)}
+.sum tfoot td{font-weight:700;border-bottom:0}
+.prog{height:14px;background:rgba(255,255,255,.2);border-radius:99px;overflow:hidden;margin:10px 0 6px}
+.prog i{display:block;height:100%;background:var(--gold);width:0;transition:width .4s}
+.book{list-style:none;padding:0;margin:12px 0 0}
+.book li{display:flex;gap:10px;align-items:center;min-height:44px;border-bottom:1px solid rgba(255,255,255,.2)}
+.book input{flex:none;width:22px;height:22px;accent-color:var(--gold)}
+.book label{flex:1;padding:8px 0;cursor:pointer}
+.sum a{color:#fff}
+.src{font-size:14px;opacity:.85;margin-top:26px;display:flex;flex-wrap:wrap;gap:4px 14px}
+footer{padding:22px max(5vw,16px) calc(90px + env(safe-area-inset-bottom,0px));font-size:14px;color:var(--mut)}
+@media(max-width:820px){.sum-g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sum" id="summary"><div class="wrap">
+ <h2 data-t="uh">The week at a glance</h2>
+ <div class="sum-g">
+  <div>
+   <h3 style="font-size:24px;margin-bottom:8px" data-t="ub">Budget per person</h3>
+   <table><tbody>
+    <tr><td data-t="b1">Return flight Basel–Budapest</td><td class="n">€60–150</td></tr>
+    <tr><td data-t="b2">Shared apartment, 6 nights, split 4 ways</td><td class="n">€130–180</td></tr>
+    <tr><td data-t="b3">Food and drinks, about €25 a day</td><td class="n">~€175</td></tr>
+    <tr><td data-t="b4">Széchenyi, ice rink, passes, Szentendre train</td><td class="n">€70–90</td></tr>
+    <tr><td data-t="b5">Airport parking or train to Basel, split</td><td class="n">€20–30</td></tr>
+   </tbody><tfoot><tr><td data-t="b6">Total</td><td class="n">€450–620</td></tr></tfoot></table>
+   <p style="font-size:14px;margin-top:10px;opacity:.85" data-t="bn">These are estimates, not live prices. Check flights on easyJet and Wizz Air for your dates.</p>
+  </div>
+  <div>
+   <h3 style="font-size:24px" data-t="up">Your progress</h3>
+   <div class="prog"><i id="pg"></i></div>
+   <p id="pgt" style="font-size:15px"></p>
+   <h3 style="font-size:24px;margin-top:18px" data-t="uk">Book before you go</h3>
+   <ul class="book" id="book"></ul>
+  </div>
+ </div>
+ <div class="src"><span data-t="srcl">Sources checked December 2026:</span> <a href="https://www.szechenyibath.hu/opening-hours">Széchenyi</a> <a href="https://bkk.hu/en/tickets-and-passes/prices/">BKK</a> <a href="https://www.inyourpocket.com/hungary/budapest/events/budapest-christmas-markets">Budapest markets</a> <a href="https://hungaryunlocked.com/great-market-hall-budapest-guide/">Great Market Hall</a> <a href="https://hungaryunlocked.com/fishermans-bastion-budapest-guide/">Fisherman's Bastion</a> <a href="https://hungaryunlocked.com/szimpla-kert-budapest-guide/">Szimpla Kert</a> <a href="https://dailynewshungary.com/citadella-reopening-budapest-top-panorama-free-park-exhibition">Citadella</a> <a href="https://www.inyourpocket.com/hungary/budapest/events/city-park-ice-rink">Ice rink</a> <a href="https://bkk.hu/en/tickets-and-passes/prices/suburban-railway-tour-ticket-h5-h8-h9-full-fare/">HÉV H5</a></div>
+</div></section>
+<footer data-t="ft">Made for four friends from Colmar. The illustrations are drawn for this page. For real photos of any stop, use its "Photos on Google Maps" link. Ticked boxes are saved only in this browser.</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+const P={
+ base:{n:"Your apartment, District VII (area)",a:"شقتكم، الحي السابع (تقريبي)",lat:47.4985,lon:19.0625},
+ szimpla:{n:"Szimpla Kert",a:"سيمبلا كيرت (Szimpla Kert)",lat:47.4970,lon:19.0633,q:"Szimpla Kert Budapest"},
+ basilica:{n:"Advent Bazilika market",a:"سوق الكاتدرائية (Advent Bazilika)",lat:47.5009,lon:19.0539,q:"St. Stephen's Basilica Budapest"},
+ vorosmarty:{n:"Vörösmarty Square market",a:"سوق ساحة فوروشمارتي (Vörösmarty tér)",lat:47.4963,lon:19.0508,q:"Vörösmarty tér Budapest"},
+ tram:{n:"Tram 2, Vigadó tér stop",a:"الترام 2، محطة فيغادو (Vigadó tér)",lat:47.4965,lon:19.0476,q:"Vigadó tér tram stop Budapest"},
+ szechenyi:{n:"Széchenyi Thermal Bath",a:"حمّام سيتشيني الحراري (Széchenyi)",lat:47.5186,lon:19.0823,q:"Széchenyi Thermal Bath"},
+ rink:{n:"City Park Ice Rink",a:"حلبة تزلج حديقة المدينة (Városliget)",lat:47.5153,lon:19.0797,q:"Városligeti Műjégpálya"},
+ castle:{n:"Buda Castle",a:"قلعة بودا (Buda Castle)",lat:47.4962,lon:19.0396,q:"Buda Castle"},
+ bastion:{n:"Fisherman's Bastion",a:"حصن الصيادين (Halászbástya)",lat:47.5022,lon:19.0348,q:"Fisherman's Bastion"},
+ hall:{n:"Great Market Hall",a:"السوق المركزي الكبير (Nagyvásárcsarnok)",lat:47.4870,lon:19.0585,q:"Great Market Hall Budapest"},
+ parl:{n:"Parliament from the Pest embankment",a:"البرلمان من ضفة بِشت",lat:47.5071,lon:19.0462,q:"Hungarian Parliament Building"},
+ szentendre:{n:"Szentendre",a:"سينتندره (Szentendre)",lat:47.6694,lon:19.0755,q:"Szentendre Fő tér",off:1},
+ obuda:{n:"Óbuda Fő tér",a:"ساحة أوبودا الرئيسية (Óbuda Fő tér)",lat:47.5412,lon:19.0448,q:"Óbuda Fő tér"},
+ citadel:{n:"Gellért Hill and the Citadella",a:"تلة جيليرت والقلعة (Citadella)",lat:47.4868,lon:19.0469,q:"Citadella Budapest"},
+ gozsdu:{n:"Gozsdu Courtyard",a:"ممرّ غوجدو (Gozsdu udvar)",lat:47.4985,lon:19.0590,q:"Gozsdu Udvar"},
+ akacfa:{n:"Instant-Fogas and Mazel Tov",a:"إنستانت-فوغاش ومازل توف",lat:47.5003,lon:19.0665,q:"Instant-Fogas Budapest"}
+};
+/* each text field is [english, arabic]; cost/hrs carry a v (verified) or e (estimate) tag */
+const DAYS=[
+ {c:"#b8322a",s:"s-plane",t:["Arrival and the first ruin bar","الوصول وأول حانة أطلال"],items:[
+  {tm:"07:30",n:["Drive Colmar → Basel-Mulhouse airport","بالسيارة من كولمار إلى مطار بازل-مولوز"],note:["About 50 minutes by car. Or take the TER to Saint-Louis and the airport bus from there.","نحو 50 دقيقة بالسيارة. أو استقلّوا قطار TER إلى سان لوي ثم حافلة المطار من هناك."],cost:["e","Parking split 4 ways, €20–30 each","موقف السيارة مقسّم على 4، بين 20 و30 يورو للشخص"],book:["Airport parking or train","موقف المطار أو القطار"]},
+  {tm:"10:00",n:["Direct flight to Budapest","رحلة مباشرة إلى بودابست"],note:["easyJet and Wizz Air both fly the route direct, about 1 h 45.","تطير easyJet وWizz Air مباشرة على هذا الخط، في نحو ساعة و45 دقيقة."],cost:["e","€60–150 return","بين 60 و150 يورو ذهابًا وإيابًا"],hrs:["v","Flight time about 1 h 45","مدة الرحلة نحو ساعة و45 دقيقة"],book:["Flights for 4","تذاكر الطيران لأربعة"],links:[["easyJet","easyJet","https://www.easyjet.com"],["Wizz Air","Wizz Air","https://wizzair.com"]]},
+  {tm:"13:30",n:["Bus 100E into the city","الحافلة 100E إلى وسط المدينة"],note:["The Airport Express runs around the clock to Deák Ferenc tér, a short walk from District VII.","تعمل حافلة المطار السريعة على مدار الساعة حتى ساحة دياك فيرينتس (Deák Ferenc tér)، على بعد خطوات من الحي السابع."],cost:["v","2,200 Ft each, not covered by travelcards","2,200 فورنت للشخص، ولا تشملها بطاقات التنقل"]},
+  {tm:"15:00",p:"base",n:["Check in, District VII","تسجيل الدخول، الحي السابع"],note:["Look for an apartment around Kazinczy, Király or Dob utca. You'll walk home from every bar.","ابحثوا عن شقة قرب شوارع كازينتسي أو كيراي أو دوب، فتعودون مشيًا من كل مكان في السهرة."],cost:["e","€130–180 each for 6 nights","بين 130 و180 يورو للشخص لست ليالٍ"],book:["Apartment for 6 nights","شقة لست ليالٍ"]},
+  {tm:"21:00",p:"szimpla",r:"szimpla",st:"szimpla",n:["Szimpla Kert","سيمبلا كيرت"],note:["The original ruin bar, two minutes from your door.","أول حانة أطلال في المدينة، على بعد دقيقتين من بابكم."],cost:["v","Free entry","الدخول مجاني"]}
+ ]},
+ {c:"#c07a1a",s:"s-dome",t:["Christmas markets","أسواق عيد الميلاد"],items:[
+  {tm:"11:00",p:"basilica",r:"basilica",st:"basilica",n:["Advent Bazilika market","سوق الكاتدرائية (Advent Bazilika)"],note:["Start with a forralt bor (mulled wine) and a chimney cake while the stalls are quiet.","ابدؤوا بكأس «فورالت بور» (نبيذ ساخن متبّل) وكعكة المدخنة بينما الأكشاك ما زالت هادئة."],cost:["v","Free entry","الدخول مجاني"],hrs:["v","Mon–Thu & Sun 11–22, Fri–Sat 11–23","الإثنين–الخميس والأحد 11–22، الجمعة–السبت 11–23"]},
+  {tm:"13:30",p:"vorosmarty",r:"vorosmarty",n:["Vörösmarty Square market","سوق ساحة فوروشمارتي"],note:["The big classic fair, about 10 minutes' walk south. The Gerbeaud café, open since 1858, is on the square.","السوق الكلاسيكي الكبير، على بعد نحو 10 دقائق مشيًا جنوبًا. ويطلّ على الساحة مقهى جيربو المفتوح منذ 1858."],cost:["v","Free entry","الدخول مجاني"]},
+  {tm:"16:30",p:"tram",r:"tram",n:["The Christmas light tram along the Danube","ترام الميلاد المضاء على طول الدانوب"],note:["Tram 2 has carried the classic light tram in past years. The 2026 routes and timetable hadn't been published when this was made.","في السنوات الماضية سار ترام الأضواء الكلاسيكي على الخط 2. لم تكن مسارات 2026 وجدولها منشورة وقت إعداد هذه الصفحة."],cost:["v","A normal ticket or travelcard","تذكرة عادية أو بطاقة تنقل"]}
+ ],tw:["Gozsdu Courtyard is about 8 minutes from the Basilica and right by your apartment. Its market is open until 19:00, so it also fits here as a late-afternoon stop if Day 6 runs out of time.","ممرّ غوجدو على بعد نحو 8 دقائق من الكاتدرائية وقريب جدًا من شقتكم. سوقه مفتوح حتى 19:00، لذا يمكن إضافته هنا في آخر العصر إذا ضاق وقت اليوم السادس."]},
+ {c:"#1f7f8f",s:"s-bath",t:["Baths and ice","الحمّامات والجليد"],items:[
+  {tm:"09:00",p:"szechenyi",r:"szechenyi",st:"szechenyi",n:["Széchenyi Thermal Bath","حمّام سيتشيني الحراري"],go:["Metro M1 (yellow line) to Széchenyi fürdő","المترو M1 (الخط الأصفر) حتى محطة Széchenyi fürdő"],note:["Plan 2–3 hours. The outdoor pools steam hardest in the cold morning air.","خصّصوا 2–3 ساعات. يتصاعد البخار من الأحواض الخارجية بأكثف ما يكون في هواء الصباح البارد."],cost:["v","From about 13,600 Ft (~€36) in 2026","من نحو 13,600 فورنت (~36 يورو) في 2026"],hrs:["v","Mon–Thu 07–20, Fri 07–22, Sat–Sun 08–20","الإثنين–الخميس 07–20، الجمعة 07–22، السبت–الأحد 08–20"],book:["Széchenyi tickets (online)","تذاكر سيتشيني (عبر الإنترنت)"],links:[["Official tickets","التذاكر الرسمية","https://www.szechenyibath.hu/opening-hours"]]},
+  {tm:"15:00",p:"rink",r:"rink",st:"rink",n:["City Park Ice Rink","حلبة تزلج حديقة المدينة"],note:["Skate on the frozen boating lake in front of Vajdahunyad Castle.","تزلّجوا على بحيرة القوارب المتجمّدة أمام قلعة فايداهونياد."],cost:["e","2026/27 prices not published. Skate hire was 3,500 Ft last season.","أسعار 2026/27 غير منشورة. كان استئجار الزلاجات 3,500 فورنت في الموسم الماضي."],links:[["Rink website","موقع الحلبة","http://mujegpalya.hu/?lang_id=2"]]},
+  {tm:"19:00",n:["Goulash and lángos dinner","عشاء غولاش ولانغوش"],note:["Lángos is fried dough with sour cream and grated cheese. Goulash is a soup here, not a stew. Both are cheap and warm you up.","اللانغوش عجين مقلي مع القشدة الحامضة والجبن المبشور. والغولاش هنا حساء وليس يخنة. كلاهما رخيص ويدفّئ."],cost:["e","About €10–15 each","نحو 10–15 يورو للشخص"]}
+ ],tw:["Book Széchenyi online: tickets go on sale up to six months ahead. Arriving at opening time gets you the thickest steam and the shortest queue.","احجزوا سيتشيني عبر الإنترنت: تُطرح التذاكر قبل ستة أشهر. الوصول عند الافتتاح يعني أكثف بخار وأقصر طابور."]},
+ {c:"#7a3e65",s:"s-bastion",t:["The Buda side","جانب بودا"],items:[
+  {tm:"09:30",p:"castle",n:["Buda Castle","قلعة بودا"],go:["Bus 16 from Deák Ferenc tér to Dísz tér, covered by your travelcard","الحافلة 16 من ساحة دياك فيرينتس إلى ساحة ديس (Dísz tér)، مشمولة ببطاقة التنقل"],note:["Walking the castle courtyards and terraces is free. Only the museums charge.","التجوّل في ساحات القلعة وشرفاتها مجاني. المتاحف وحدها بتذاكر."],cost:["e","Free to walk around","التجوّل مجاني"]},
+  {tm:"11:00",p:"bastion",r:"bastion",st:"bastion",n:["Fisherman's Bastion","حصن الصيادين"],note:["White turrets and the best view of the Parliament across the river.","أبراج بيضاء وأجمل منظر للبرلمان عبر النهر."],cost:["v","Lower terraces free. Upper terrace 1,700 Ft.","الشرفات السفلى مجانية. الشرفة العليا 1,700 فورنت."]},
+  {tm:"13:30",p:"hall",r:"gmh",st:"hall",n:["Great Market Hall","السوق المركزي الكبير"],go:["Tram 2 or metro M4 to Fővám tér","الترام 2 أو المترو M4 حتى Fővám tér"],note:["Lunch at the lángos counters on the upper gallery.","الغداء عند أكشاك اللانغوش في الطابق العلوي."],cost:["v","Free entry","الدخول مجاني"]},
+  {tm:"17:00",p:"parl",n:["Danube walk at night","نزهة ليلية على الدانوب"],note:["Walk north along the Pest embankment to the lit-up Parliament. Stop at the Shoes on the Danube Bank memorial on the way.","امشوا شمالًا على ضفة بِشت حتى البرلمان المضاء، وتوقّفوا في الطريق عند نصب «الأحذية على ضفة الدانوب»."],cost:["v","Free","مجاني"]}
+ ],tw:["Two suggestions; your plan above is unchanged. <b>1.</b> Swap the morning order: be at Fisherman's Bastion before 09:00, when the upper terrace is free and nearly empty, then walk south to the palace. <b>2.</b> Move the Great Market Hall to Day 6. It stands at the Pest end of Liberty Bridge, just below Gellért Hill, so Day 4 would stop zig-zagging across town and Day 6 would get an easy lunch stop.","اقتراحان، وخطتكم أعلاه لم تتغيّر. <b>1.</b> اعكسوا ترتيب الصباح: كونوا في حصن الصيادين قبل 09:00، حين تكون الشرفة العليا مجانية وشبه فارغة، ثم امشوا جنوبًا إلى القصر. <b>2.</b> انقلوا السوق المركزي الكبير إلى اليوم السادس. فهو عند طرف جسر الحرية من جهة بِشت، أسفل تلة جيليرت تمامًا، فلا يعود اليوم الرابع متعرّجًا عبر المدينة، ويحصل اليوم السادس على محطة غداء سهلة."]},
+ {c:"#3f7a3a",s:"s-spire",t:["Up the river to Szentendre","صعودًا مع النهر إلى سينتندره"],items:[
+  {tm:"10:00",p:"szentendre",r:"szentendre",st:"szentendre",n:["Day trip to Szentendre","رحلة يومية إلى سينتندره"],go:["Metro M2 to Batthyány tér, then HÉV H5, about 40 minutes","المترو M2 إلى Batthyány tér، ثم قطار HÉV H5، نحو 40 دقيقة"],note:["Baroque spires, cobbled lanes and a small Christmas market.","أبراج كنائس باروكية، وأزقّة مرصوفة، وسوق ميلاد صغير."],cost:["v","Your pass covers the trip to Békásmegyer. Buy an extension ticket for the rest.","تغطي بطاقتكم الرحلة حتى بيكاشميغير (Békásmegyer). اشتروا تذكرة تمديد للباقي."]},
+  {tm:"17:00",p:"obuda",r:"obuda",n:["Óbuda market on the way back","سوق أوبودا في طريق العودة"],go:["Get off the H5 at Szentlélek tér","انزلوا من H5 في محطة Szentlélek tér"],note:["A neighbourhood market with fewer tourists. Nearby, look for Imre Varga's bronze women waiting under umbrellas.","سوق حيّ بسيّاح أقل. وبالقرب منه ابحثوا عن تماثيل إمره فارغا البرونزية لنساء ينتظرن تحت المظلات."],cost:["v","Free","مجاني"]}
+ ],tw:["This day already works well: Óbuda's Szentlélek tér stop is on the same HÉV line home, so there's no backtracking.","هذا اليوم منظَّم جيدًا أصلًا: محطة Szentlélek tér في أوبودا على خط HÉV نفسه في طريق العودة، فلا رجوع إلى الوراء."]},
+ {c:"#a1502c",s:"s-citadel",t:["View from the top, last night out","المنظر من القمة، والسهرة الأخيرة"],items:[
+  {tm:"10:00",p:"citadel",st:"citadel",n:["Gellért Hill and the Citadella","تلة جيليرت والقلعة"],go:["Walk up from Szent Gellért tér by Liberty Bridge, 20–30 minutes","صعودًا مشيًا من Szent Gellért tér عند جسر الحرية، 20–30 دقيقة"],note:["The fortress reopened in April 2026 after 11 years. Its park and terraces are free.","أُعيد افتتاح الحصن في أبريل 2026 بعد إغلاق دام 11 عامًا. الحديقة والشرفات مجانية."],cost:["v","Free","مجاني"]},
+  {tm:"14:00",p:"gozsdu",r:"gozsdu",n:["Gozsdu Courtyard market","سوق ممرّ غوجدو"],note:["A string of linked courtyards between Király and Dob utca, filled with Christmas stalls.","سلسلة من الساحات المتصلة بين شارعي كيراي ودوب، مليئة بأكشاك الميلاد."],cost:["v","Free","مجاني"],hrs:["v","Mon–Thu 12–19, Fri–Sun 10–19","الإثنين–الخميس 12–19، الجمعة–الأحد 10–19"]},
+  {tm:"21:00",p:"akacfa",n:["Last night out","السهرة الأخيرة"],note:["Instant-Fogas is a maze of bars and dance floors. Mazel Tov, next door, has Middle Eastern food under a glass roof.","إنستانت-فوغاش متاهة من الحانات وحلبات الرقص. ومازل توف المجاور يقدّم طعامًا شرق أوسطيًا تحت سقف زجاجي."],cost:["e","Check Christmas-week hours","تحقّقوا من ساعات أسبوع الميلاد"]}
+ ],tw:["If you take the Day 4 swap: Gellért Hill, then a 5-minute walk across Liberty Bridge to the Great Market Hall for lunch, then Gozsdu. On Saturdays the Market Hall closes at 16:00, and the date check flags this.","إذا أخذتم بتعديل اليوم الرابع: تلة جيليرت، ثم 5 دقائق مشيًا عبر جسر الحرية إلى السوق المركزي الكبير للغداء، ثم غوجدو. يغلق السوق الكبير يوم السبت الساعة 16:00، وفحص التاريخ يُنبّهكم إلى ذلك."]},
+ {c:"#4a5a66",s:"s-plane",t:["Home","العودة"],items:[
+  {tm:"08:30",n:["Bus 100E to the airport","الحافلة 100E إلى المطار"],note:["From Deák Ferenc tér. Allow plenty of time.","من ساحة دياك فيرينتس. اتركوا وقتًا كافيًا."],cost:["v","2,200 Ft","2,200 فورنت"]},
+  {tm:"11:00",n:["Fly back to Basel, drive home to Colmar","الرحلة إلى بازل، ثم بالسيارة إلى كولمار"],note:["Back in Colmar in time for the Christmas markets at home.","تعودون إلى كولمار في الوقت المناسب لأسواق الميلاد هناك."],cost:["e","Included in the flight price","مشمول في سعر الرحلة"]}
+ ]}
+];
+const STORIES={
+ basilica:{p:"basilica",c:"#c07a1a",s:"s-dome",
+  en:{t:"Advent Bazilika",k:"Europe's best Christmas market of 2026",lede:"After dark, light shows play across the Basilica's columns while the square below fills with smoke from the chimney-cake grills and the smell of cinnamon and wine.",why:"In October 2026, European Best Destinations named it Europe's best Christmas market. Even so, it feels like a neighbourhood gathering, with Hungarians meeting here after work.",look:"The kürtőskalács (chimney cake): dough wrapped around a wooden spit, turned over coals, then rolled in sugar and walnuts.",photo:"Stand at the far end of Szent István tér at blue hour, around 16:00, so the tree, the stalls and the lit dome line up in one frame.",hist:"The Basilica took over 50 years to build and was finished in 1905. Its dome is 96 m tall, the same height as the Parliament, and nothing in the centre is allowed to rise higher.",prac:"13 Nov 2026 – 1 Jan 2027. Mon–Thu & Sun 11:00–22:00, Fri–Sat 11:00–23:00. Free entry."},
+  ar:{t:"سوق الكاتدرائية",k:"أفضل سوق ميلاد في أوروبا لعام 2026",lede:"بعد حلول الظلام تتراقص عروض الضوء على أعمدة الكاتدرائية، بينما تمتلئ الساحة بدخان شوّايات كعكة المدخنة ورائحة القرفة والنبيذ.",why:"في أكتوبر 2026 اختاره موقع European Best Destinations أفضل سوق ميلاد في أوروبا. ومع ذلك يبقى أشبه بتجمّع حيّ يلتقي فيه أهل بودابست بعد العمل.",look:"كعكة المدخنة (كورتوشكالاتش): عجين ملفوف حول سيخ خشبي يُشوى فوق الجمر ثم يُدحرج في السكر والجوز.",photo:"قفوا في الطرف البعيد من ساحة القديس ستيفن عند الغسق، نحو 16:00، لتجتمع الشجرة والأكشاك والقبة المضاءة في صورة واحدة.",hist:"استغرق بناء الكاتدرائية أكثر من 50 عامًا واكتمل عام 1905. يبلغ ارتفاع قبتها 96 مترًا، أي ارتفاع البرلمان نفسه، ولا يُسمح لأي مبنى في الوسط بأن يعلوها.",prac:"13 نوفمبر 2026 – 1 يناير 2027. الإثنين–الخميس والأحد 11:00–22:00، الجمعة–السبت 11:00–23:00. الدخول مجاني."}},
+ szechenyi:{p:"szechenyi",c:"#1f7f8f",s:"s-bath",
+  en:{t:"Széchenyi Bath",k:"Hot water, cold air",lede:"Outside it can be below freezing. In the outdoor thermal pool it's warm enough that the yellow neo-baroque façades disappear into the steam, and older men play chess on floating boards.",why:"Opened in 1913, it is Europe's largest thermal bath complex. The Gellért baths are closed for renovation until 2028, so this is the bath to see.",look:"The whirlpool ring in the round pool, which pulls everyone along in a circle, and the chess players by the steps.",photo:"From the steps at the end of the outdoor pool, looking back at the domed central wing. Mornings have the most steam.",hist:"The water comes from a deep artesian well in City Park that was drilled in the 19th century. Budapest sits on more than a hundred hot springs.",prac:"Mon–Thu 07–20, Fri 07–22, Sat–Sun 08–20. From 21 Dec to 3 Jan it opens at 08:00, and on 25–26 Dec and 1 Jan at 10:00. Last entry is one hour before closing. No children under 14. Bring flip-flops and a towel."},
+  ar:{t:"حمّام سيتشيني",k:"ماء ساخن وهواء بارد",lede:"في الخارج قد تكون الحرارة تحت الصفر، أما في الحوض الحراري الخارجي فالماء دافئ لدرجة أن الواجهات الصفراء الباروكية تختفي في البخار، بينما يلعب كبار السن الشطرنج على ألواح عائمة.",why:"افتُتح عام 1913، وهو أكبر مجمّع حمّامات حرارية في أوروبا. حمّامات جيليرت مغلقة للترميم حتى 2028، لذا فهذا هو الحمّام الذي يجب أن تروه.",look:"الدوّامة في الحوض الدائري التي تسحب الجميع في دائرة، ولاعبو الشطرنج عند الدرجات.",photo:"من الدرجات في طرف الحوض الخارجي، باتجاه الجناح المركزي ذي القبة. الصباح هو وقت البخار الأكثف.",hist:"يأتي الماء من بئر ارتوازية عميقة في حديقة المدينة حُفرت في القرن التاسع عشر. وتقع بودابست فوق أكثر من مئة نبع حار.",prac:"الإثنين–الخميس 07–20، الجمعة 07–22، السبت–الأحد 08–20. من 21 ديسمبر إلى 3 يناير يفتح الساعة 08:00، وفي 25–26 ديسمبر و1 يناير الساعة 10:00. آخر دخول قبل الإغلاق بساعة. ممنوع على من هم دون 14 عامًا. أحضروا شبشبًا ومنشفة."}},
+ rink:{p:"rink",c:"#2f6f9f",s:"s-bath",
+  en:{t:"City Park Ice Rink",k:"Skating under a castle",lede:"Each winter the City Park boating lake becomes 12,000 m² of ice, with Vajdahunyad Castle lit up behind it.",why:"It has operated since 1870, making it one of the oldest ice rinks in Europe, and it's right next to Széchenyi.",look:"The castle's mix of styles. It was built as a copy of famous Hungarian buildings for the 1896 millennium celebrations.",photo:"From the bridge over the rink, with the castle towers behind the skaters.",hist:"The rink's ice was first artificially frozen in the 1920s.",prac:"Season expected late Nov 2026 to late Feb 2027, weather permitting. Last season weekday sessions were 09–13 and 17–21. The 2026/27 prices weren't published at the time of writing."},
+  ar:{t:"حلبة تزلج حديقة المدينة",k:"تزلّج تحت قلعة",lede:"كل شتاء تتحوّل بحيرة القوارب في حديقة المدينة إلى 12,000 متر مربع من الجليد، وخلفها قلعة فايداهونياد مضاءة.",why:"تعمل منذ 1870، ما يجعلها من أقدم حلبات التزلج في أوروبا، وهي بجوار حمّام سيتشيني مباشرة.",look:"مزيج الطرز المعمارية في القلعة، التي بُنيت نسخةً من مبانٍ مجرية شهيرة لاحتفالات الألفية عام 1896.",photo:"من الجسر فوق الحلبة، وأبراج القلعة خلف المتزلّجين.",hist:"جُمّد جليد الحلبة صناعيًا لأول مرة في عشرينيات القرن العشرين.",prac:"يُتوقّع أن يمتد الموسم من أواخر نوفمبر 2026 إلى أواخر فبراير 2027، حسب الطقس. في الموسم الماضي كانت فترات أيام الأسبوع 09–13 و17–21. لم تُنشر أسعار 2026/27 وقت الكتابة."}},
+ bastion:{p:"bastion",c:"#7a3e65",s:"s-bastion",
+  en:{t:"Fisherman's Bastion",k:"Built only for the view",lede:"Seven white stone turrets that look medieval but date from around 1900. They were built to frame the view across the Danube to the Parliament.",why:"It's the best viewpoint over Pest. Come early and you may have the upper terrace to yourselves.",look:"The diamond-patterned glazed tiles on Matthias Church next door, and the bronze statue of King St Stephen on horseback.",photo:"Through the arches at the north end, looking toward the Parliament. Mid-December sunrise is about 07:25.",hist:"Frigyes Schulek designed it between 1895 and 1902. The seven towers stand for the seven Magyar tribes, and the name comes from the fishermen's guild that once defended this part of the wall.",prac:"Lower terraces are open and free 24 hours. The upper terrace costs 1,700 Ft from 09:00 to 19:00 (1 Oct–23 Dec) and is free outside those hours."},
+  ar:{t:"حصن الصيادين",k:"بُني من أجل المنظر فقط",lede:"سبعة أبراج حجرية بيضاء تبدو من العصور الوسطى لكنها تعود إلى نحو عام 1900، وقد بُنيت لتؤطّر المنظر عبر الدانوب نحو البرلمان.",why:"إنه أجمل مطلّ على بِشت. تعالوا باكرًا وقد تكون الشرفة العليا لكم وحدكم.",look:"البلاط المزجّج بنقوش المعيّنات على كنيسة ماتياس المجاورة، والتمثال البرونزي للملك القديس ستيفن على حصانه.",photo:"عبر الأقواس في الطرف الشمالي باتجاه البرلمان. شروق الشمس في منتصف ديسمبر نحو 07:25.",hist:"صمّمه فريجيش شولك بين 1895 و1902. تمثّل الأبراج السبعة القبائل المجرية السبع، ويأتي الاسم من نقابة الصيادين التي دافعت يومًا عن هذا الجزء من السور.",prac:"الشرفات السفلى مفتوحة ومجانية على مدار الساعة. الشرفة العليا بـ1,700 فورنت من 09:00 إلى 19:00 (1 أكتوبر–23 ديسمبر)، ومجانية خارج هذه الساعات."}},
+ szimpla:{p:"szimpla",c:"#b8322a",s:"s-glass",
+  en:{t:"Szimpla Kert",k:"Where the ruin bars began",lede:"A crumbling tenement turned into a maze of rooms: mismatched chairs, bathtubs as sofas, graffiti on every wall and an old Trabant in the courtyard.",why:"Ruin bars began here in the early 2000s, in empty pre-war buildings of the old Jewish Quarter. Dozens of bars across the district have followed its lead.",look:"The upstairs rooms, the bike-wheel lamps and the messages written all over the walls. On Sunday mornings the courtyard becomes a farmers' market.",photo:"From the first-floor balcony looking down into the courtyard and the Trabant.",hist:"District VII was Budapest's Jewish Quarter. The Dohány Street Synagogue, Europe's largest, is a few streets away.",prac:"Free entry. Open roughly from the afternoon until 04:00, and on Sundays from 09:00 with the farmers' market from 09:00 to 14:00. Fully closed on 23, 24, 25, 26 and 31 December."},
+  ar:{t:"سيمبلا كيرت",k:"حيث بدأت حانات الأطلال",lede:"مبنى سكني متهالك تحوّل إلى متاهة من الغرف: كراسٍ غير متناسقة، وأحواض استحمام كأرائك، ورسوم على كل جدار، وسيارة ترابانت قديمة في الفناء.",why:"بدأت حانات الأطلال هنا في أوائل الألفية الثالثة، في مبانٍ فارغة من فترة ما قبل الحرب في الحي اليهودي القديم، ثم سارت على خطاه عشرات الأماكن في الحي.",look:"الغرف العلوية، والمصابيح المصنوعة من عجلات الدراجات، والرسائل المكتوبة على الجدران. صباح الأحد يتحوّل الفناء إلى سوق للمزارعين.",photo:"من شرفة الطابق الأول نحو الفناء والترابانت.",hist:"كان الحي السابع الحي اليهودي في بودابست، ويقع كنيس شارع دوهاني، الأكبر في أوروبا، على بعد بضعة شوارع.",prac:"الدخول مجاني. مفتوح تقريبًا من بعد الظهر حتى 04:00، ويوم الأحد من 09:00 مع سوق المزارعين من 09:00 إلى 14:00. مغلق تمامًا في 23 و24 و25 و26 و31 ديسمبر."}},
+ hall:{p:"hall",c:"#7a3e65",s:"s-hall",
+  en:{t:"Great Market Hall",k:"Paprika under a cathedral roof",lede:"A steel-and-brick hall the size of a train station, hung with dried paprika and salamis, with jars of pickles stacked in pyramids.",why:"It's the city's largest and oldest indoor market. Shop for real paprika, Tokaji wine or Pick salami to take home.",look:"The glazed Zsolnay roof tiles outside. Inside, take the stairs to the gallery for lángos and stuffed cabbage.",photo:"From the upper gallery looking down the central aisle.",hist:"Opened in 1897, designed by Samu Pecz.",prac:"Mon–Fri 06–18, Sat 06–16, Sun 10–16 (most stalls closed Sunday). Closed on public holidays. Free."},
+  ar:{t:"السوق المركزي الكبير",k:"بابريكا تحت سقف كاتدرائية",lede:"قاعة من الحديد والطوب بحجم محطة قطار، تتدلّى منها حبال البابريكا المجفّفة والنقانق، وتتكدّس فيها مرطبانات المخللات كالأهرامات.",why:"إنه أكبر وأقدم سوق مسقوف في المدينة. اشتروا البابريكا الأصلية لتأخذوها معكم.",look:"بلاط زولناي المزجّج على السقف من الخارج. وفي الداخل اصعدوا إلى الطابق العلوي للانغوش ولفائف الملفوف المحشو.",photo:"من الطابق العلوي باتجاه الممر الرئيسي.",hist:"افتُتح عام 1897، وصمّمه المهندس شامو بيتس.",prac:"الإثنين–الجمعة 06–18، السبت 06–16، الأحد 10–16 (معظم الأكشاك مغلقة يوم الأحد). مغلق في العطل الرسمية. الدخول مجاني."}},
+ szentendre:{p:"szentendre",c:"#3f7a3a",s:"s-spire",
+  en:{t:"Szentendre",k:"A painter's town on the river",lede:"Coloured houses, baroque church spires and steep cobbled lanes running down to the Danube, 40 minutes from Batthyány tér.",why:"It's a complete change of pace from the capital. The town is small enough to walk end to end in an hour, with cafés everywhere.",look:"The Serbian Orthodox Blagoveštenska church on the main square and the marzipan museum.",photo:"From the lane up to the church on the hill, looking down over the rooftops.",hist:"Serbian merchants who settled here centuries ago built the town's Orthodox churches. In the 20th century it became an artists' colony.",prac:"Take HÉV H5 from Batthyány tér, about 40 minutes. The Budapest pass covers you to Békásmegyer, so buy an extension ticket for the rest. Check the Christmas market dates locally."},
+  ar:{t:"سينتندره",k:"بلدة الرسّامين على النهر",lede:"بيوت ملوّنة، وأبراج كنائس باروكية، وأزقّة مرصوفة شديدة الانحدار تنزل نحو الدانوب، على بعد 40 دقيقة من ساحة باتياني.",why:"تغيير كامل لإيقاع العاصمة. البلدة صغيرة بما يكفي لتعبروها من طرف إلى طرف في ساعة، والمقاهي في كل مكان.",look:"كنيسة بلاغوفيشتنسكا الصربية الأرثوذكسية في الساحة الرئيسية، ومتحف المرزبان.",photo:"من الزقاق الصاعد إلى الكنيسة على التلة، مطلًّا على الأسطح.",hist:"بنى التجار الصرب الذين استقرّوا هنا قبل قرون كنائس البلدة الأرثوذكسية، وفي القرن العشرين صارت مستعمرة للفنانين.",prac:"خذوا قطار HÉV H5 من ساحة باتياني، نحو 40 دقيقة. تغطيكم بطاقة بودابست حتى بيكاشميغير، فاشتروا تذكرة تمديد للباقي. تحقّقوا محليًا من مواعيد سوق الميلاد."}},
+ citadel:{p:"citadel",c:"#a1502c",s:"s-citadel",
+  en:{t:"Gellért Hill",k:"The whole city at your feet",lede:"From the top you can see all of Budapest: every bridge, the Parliament, the castle and Pest stretching out to the horizon.",why:"The Citadella reopened in April 2026 after 11 years closed, with new parks, viewpoints and walkways. It's free.",look:"The Liberty Statue, a woman holding a palm leaf above the city, and the Cave Church on the way up.",photo:"From the eastern wall, looking north along the river to the Chain Bridge and the Parliament.",hist:"The Habsburgs built the fortress after the 1848–49 revolution to watch over the city. The Liberty Statue was added in 1947.",prac:"The park and terraces are free. It's a 20–30 minute climb from Szent Gellért tér at the Buda end of Liberty Bridge."},
+  ar:{t:"تلة جيليرت",k:"المدينة كلها تحت أقدامكم",lede:"من القمة ترون بودابست كلها: كل الجسور، والبرلمان، والقلعة، وبِشت ممتدة حتى الأفق.",why:"أُعيد افتتاح القلعة الحصينة (سيتاديلا) في أبريل 2026 بعد 11 عامًا من الإغلاق، مع حدائق ومطلّات وممرات جديدة، والدخول مجاني.",look:"تمثال الحرية، امرأة ترفع سعفة نخيل فوق المدينة، وكنيسة الكهف في طريق الصعود.",photo:"من السور الشرقي، باتجاه الشمال على طول النهر نحو جسر السلاسل والبرلمان.",hist:"بنى آل هابسبورغ الحصن بعد ثورة 1848–1849 لمراقبة المدينة، وأُضيف تمثال الحرية عام 1947.",prac:"الحديقة والشرفات مجانية. الصعود 20–30 دقيقة من ساحة سانت جيليرت عند طرف جسر الحرية من جهة بودا."}}
+};
+const AR={h1:"بودابست في البرد",sub:"سبعة أيام شتوية لأربعة أصدقاء من كولمار: حمّامات يتصاعد منها البخار، وأسواق عيد الميلاد، وحانات الأطلال، ونهر الدانوب مضاءً في الليل.",
+ n1:"نظرة عامة",n2:"الخريطة",n3:"اليوم 1",n4:"حكايات",n5:"معلومات عملية",n6:"الملخّص",fab:"القائمة",
+ dh:"أسبوع من البخار والنبيذ الساخن وأضواء الدانوب",dl:"سافروا من مطار بازل-مولوز، وأقيموا في الحي اليهودي القديم، واقضوا ست ليالٍ بين أسواق الميلاد وحمّام حراري وتلة القلعة في بودا ورحلة نهرية ليوم واحد.",depl:"تاريخ المغادرة",
+ g1:"بالسيارة إلى مطار بازل-مولوز",g2:"رحلة جوية، نحو ساعة و45 دقيقة",g3:"الحافلة 100E إلى المدينة",g4:"المترو والترام والمشي",g5:"قطار HÉV إلى سينتندره",
+ s1:"7 أيام",s1s:"6 ليالٍ، من اليوم 1 إلى اليوم 7",s2s:"مكانًا في الخطة",s3s:'للشخص، شاملًا كل شيء <span class="chip e">تقدير</span>',s4s:"للأصدقاء الأربعة",s5:"3 / −2 °C",s5s:"متوسط النهار/الليل في ديسمبر",s6s:"غروب الشمس في منتصف ديسمبر",
+ wx:'أرقام الطقس متوسطات ديسمبر على المدى الطويل وليست توقعات مباشرة. لا تستطيع هذه الصفحة تحميل بيانات مباشرة، لذا راجعوا <a href="https://www.met.hu/en/idojaras/elorejelzes/" style="color:#fff">met.hu</a> قبل السفر ببضعة أيام. علامة <span class="chip v">مؤكَّد</span> تعني ساعات وأسعارًا تحقّقنا منها في مصادر 2026، وعلامة <span class="chip e">تقدير</span> تعني أرقامًا يجب تأكيدها.',
+ mh:"كل محطة على الخريطة الحقيقية",mp:"الدبابيس في مواقعها الحقيقية حسب GPS، أما النهر والجسور فمبسّطة. اختاروا يومًا لرؤية مساره، ثم اضغطوا على دبوس للحصول على الاتجاهات. تقع سينتندره على بعد 20 كم شمالًا، خارج الحافة العليا للخريطة.",
+ sh:"لماذا يستحق كل مكان هذا البرد",sp:"حكايات قصيرة عن المحطات الكبرى: ما الذي تبحثون عنه، وأين تلتقطون الصورة، وقليل من التاريخ لتحكوه للآخرين.",prev:"→ السابق",next:"التالي ←",
+ ph:"أمور عملية قبل السفر",p1:"التنقّل",t1:"تذكرة رحلة واحدة",t2:"بطاقة تنقّل 24 ساعة",t3:"بطاقة تنقّل 72 ساعة",t4:"اشتراك 7 أيام",t5:"حافلة المطار 100E",cv:"مؤكَّد",cc:"تحقّقوا",
+ tp:"بطاقات التنقّل لا تشمل حافلة المطار 100E، التي تعمل على مدار الساعة حتى ساحة دياك فيرينتس (Deák Ferenc tér). وتغطي بطاقة بودابست قطار HÉV حتى بيكاشميغير (Békásmegyer) فقط، لذا اشتروا تذكرة تمديد للجزء الأخير حتى سينتندره. كل شيء يُباع في تطبيق <b>BudapestGO</b>.",
+ p2:"المال والهاتف",m1:'العملة في المجر هي <b>الفورنت (HUF)</b>. تقريبًا 380–400 فورنت = 1 يورو <span class="chip e">تقدير</span>.',m2:"تعمل البطاقات البنكية في كل مكان تقريبًا. إذا عرض عليكم جهاز الدفع الدفع باليورو فارفضوا وادفعوا بالفورنت، لأن سعر التحويل أسوأ.",m3:"استخدموا أجهزة الصرف التابعة للبنوك، وتجنّبوا أجهزة Euronet.",m4:"المقابس الكهربائية مثل فرنسا، والتجوال الأوروبي مشمول.",m5:"خذوا معكم البطاقة الأوروبية للتأمين الصحي (<i>carte européenne d'assurance maladie</i>).",m6:"رقم الطوارئ: <b>112</b>.",
+ p3:"ماذا تحملون وماذا تقولون",k1:"ملابس سباحة وشبشب ومنشفة لحمّام سيتشيني.",k2:"طبقات ملابس حرارية وقبعة وأحذية مقاومة للماء. توقّعوا نهارًا حول 3 °C وليالي تحت الصفر.",k3:"مصباح الهاتف: يحلّ الظلام قبل الساعة 16:00.",
+ phr:'<span class="hu">Szia</span> (سيا) مرحبًا · <span class="hu">Köszönöm</span> (كوسونوم) شكرًا · <span class="hu">Egészségedre!</span> (إيغيسشيغيدري) بصحتك · <span class="hu">Kérek egy forralt bort</span> (كيريك إيدج فورالت بورت) نبيذًا ساخنًا من فضلك',
+ uh:"الأسبوع في لمحة",ub:"الميزانية للشخص الواحد",b1:"رحلة ذهاب وإياب بازل–بودابست",b2:"شقة مشتركة، 6 ليالٍ، مقسّمة على 4",b3:"الطعام والمشروبات، نحو 25 يورو يوميًا",b4:"سيتشيني، حلبة التزلج، بطاقات التنقّل، قطار سينتندره",b5:"موقف المطار أو القطار إلى بازل، مقسّمًا",b6:"المجموع",bn:"هذه تقديرات وليست أسعارًا مباشرة. راجعوا أسعار الرحلات على easyJet وWizz Air لتواريخكم.",
+ up:"تقدّمكم",uk:"احجزوا قبل السفر",srcl:"مصادر تحقّقنا منها في ديسمبر 2026:",
+ ft:"صُنعت لأربعة أصدقاء من كولمار. الرسوم مرسومة خصيصًا لهذه الصفحة. لرؤية صور حقيقية لأي محطة، استخدموا رابط «الصور على خرائط Google». العلامات التي تضعونها تُحفظ في هذا المتصفح فقط."};
+const L={
+ en:{btn:"العربية",sug:"suggested",det:"Details and links",cost:"Cost",hrs:"Hours",book:"Book ahead",bookY:"Yes, see the checklist in the summary",photos:"Photos on Google Maps",story:"Read the story",how:"How to get there: ",walk:n=>`≈ ${n} min walk from the previous stop`,v:"verified",e:"estimate",nodate:"Set a departure date to see weekdays",day:"Day",tweak:"Suggested tweak:",mark:n=>`Mark ${n} as done`,
+  cd:n=>n===1?"day until you leave":"days until you leave",during:"of the trip: enjoy it",fin:"trip finished",setd:"set your departure date",ex:"(example date, change it to yours)",
+  all:"All days",allStops:"All stops",tap:"Tap a pin or a name for directions.",open:"Open in Google Maps",from:n=>`Directions from ${n}`,szn:"Szentendre, 20 km north",buda:"Buda",pest:"Pest",mar:"Margaret Br.",lib:"Liberty Br.",
+  why:"Why it's special",look:"Look out for",photo:"Best photo",hist:"A bit of history",prac:"Practical",gmfull:"Photos and location on Google Maps",showmap:"Show on the trip map",close:"Close",
+  prog:(n,t,b,bt)=>`${n} of ${t} activities ticked off, ${b} of ${bt} bookings done.`,extra:["Travelcards in the BudapestGO app","European Health Insurance Card for each of you"],
+  hero:"Illustration: the Hungarian Parliament across the Danube at dusk, with the Chain Bridge and falling snow",mapL:"Map of Budapest with the trip's stops",showDay:"Show day",locale:"en-GB",
+  f:{season:"Dates checked for the 2026/27 season only",gmhHol:"Closed: public holiday",gmhSun:"Sunday: open 10–16, most stalls closed",gmhSat:"Saturday: closes at 16:00",gmhOpen:"Open 06–18 this day",szC:"Szimpla is closed this day",szSun:"Sunday farmers’ market 09–14",szO:"Open this night",gozY:"Market running (4–23 Dec)",gozN:"Market not running this day (4–23 Dec)",obY:"Market running (27 Nov–23 Dec)",obN:"Market not running this day (27 Nov–23 Dec)",basY:"Market running (13 Nov–1 Jan)",vorY:"Market running (13 Nov–31 Dec)",mktN:"Market closed this day",trN:"Light trams run from 27 Nov, ending around 6 Jan",trH:"Last year no light trams on 24 and 31 Dec",trY:"Light fleet running from dusk",szeH:"Holiday: opens at 10:00",szeS:"Holiday season: opens at 08:00",szeF:"Friday: open until 22:00",szeW:"Weekend: 08:00–20:00",baH:"Upper-terrace hours for 24 Dec–1 Jan not published",baF:"Upper terrace free before 09:00 and after 19:00",rink:"Weather permitting: check the rink is open",szent:"Check Szentendre’s market dates locally"}},
+ ar:{btn:"English",sug:"مقترح",det:"التفاصيل والروابط",cost:"التكلفة",hrs:"الساعات",book:"احجزوا مسبقًا",bookY:"نعم، راجعوا القائمة في الملخّص",photos:"الصور على خرائط Google",story:"اقرأ الحكاية",how:"كيف تصلون: ",walk:n=>`≈ ${n} دقيقة سيرًا من المحطة السابقة`,v:"مؤكَّد",e:"تقدير",nodate:"حدّدوا تاريخ المغادرة لرؤية أيام الأسبوع",day:"اليوم",tweak:"تعديل مقترح:",mark:n=>`تمّ: ${n}`,
+  cd:n=>n===1?"يوم حتى السفر":n===2?"يومان حتى السفر":n<=10?"أيام حتى السفر":"يومًا حتى السفر",during:"من الرحلة: استمتعوا",fin:"انتهت الرحلة",setd:"حدّدوا تاريخ المغادرة",ex:"(تاريخ مثال، غيّروه إلى تاريخكم)",
+  all:"كل الأيام",allStops:"كل المحطات",tap:"اضغطوا على دبوس أو اسم للحصول على الاتجاهات.",open:"افتحوا في خرائط Google",from:n=>`الاتجاهات من ${n}`,szn:"سينتندره، 20 كم شمالًا",buda:"بودا",pest:"بِشت",mar:"جسر مارغريت",lib:"جسر الحرية",
+  why:"لماذا هو مميّز",look:"ابحثوا عن",photo:"أفضل صورة",hist:"قليل من التاريخ",prac:"معلومات عملية",gmfull:"الصور والموقع على خرائط Google",showmap:"اعرضوه على خريطة الرحلة",close:"إغلاق",
+  prog:(n,t,b,bt)=>`أنجزتم ${n} من ${t} نشاطًا، و${b} من ${bt} حجوزات.`,extra:["بطاقات التنقّل في تطبيق BudapestGO","البطاقة الأوروبية للتأمين الصحي لكل واحد منكم"],
+  hero:"رسم توضيحي: البرلمان المجري عبر الدانوب عند الغسق، مع جسر السلاسل وثلج يتساقط",mapL:"خريطة بودابست مع محطات الرحلة",showDay:"اختيار اليوم",locale:"ar-u-nu-latn",
+  f:{season:"التواريخ مُتحقَّق منها لموسم 2026/27 فقط",gmhHol:"مغلق: عطلة رسمية",gmhSun:"الأحد: مفتوح 10–16 لكن معظم الأكشاك مغلقة",gmhSat:"السبت: يغلق الساعة 16:00",gmhOpen:"مفتوح 06–18 في هذا اليوم",szC:"سيمبلا مغلق في هذا اليوم",szSun:"سوق المزارعين يوم الأحد 09–14",szO:"مفتوح هذه الليلة",gozY:"السوق مفتوح (4–23 ديسمبر)",gozN:"السوق غير مفتوح في هذا اليوم (4–23 ديسمبر)",obY:"السوق مفتوح (27 نوفمبر–23 ديسمبر)",obN:"السوق غير مفتوح في هذا اليوم (27 نوفمبر–23 ديسمبر)",basY:"السوق مفتوح (13 نوفمبر–1 يناير)",vorY:"السوق مفتوح (13 نوفمبر–31 ديسمبر)",mktN:"السوق مغلق في هذا اليوم",trN:"ترامات الأضواء تعمل من 27 نوفمبر حتى نحو 6 يناير",trH:"في العام الماضي لم تعمل ترامات الأضواء يومي 24 و31 ديسمبر",trY:"أسطول الأضواء يعمل منذ الغروب",szeH:"عطلة: يفتح الساعة 10:00",szeS:"موسم الأعياد: يفتح الساعة 08:00",szeF:"الجمعة: مفتوح حتى 22:00",szeW:"نهاية الأسبوع: 08:00–20:00",baH:"ساعات الشرفة العليا بين 24 ديسمبر و1 يناير غير منشورة",baF:"الشرفة العليا مجانية قبل 09:00 وبعد 19:00",rink:"حسب الطقس: تأكّدوا أن الحلبة مفتوحة",szent:"تحقّقوا محليًا من مواعيد سوق سينتندره"}}
+};
+
+let lang=store.get('bp-lang','en');if(!L[lang])lang='en';
+const T=()=>L[lang];
+const X2=a=>Array.isArray(a)?(lang==='ar'?a[1]:a[0]):a;
+const pn=k=>lang==='ar'?P[k].a:P[k].n;
+const EN={};document.querySelectorAll('[data-t]').forEach(e=>{if(!(e.dataset.t in EN))EN[e.dataset.t]=e.innerHTML});
+
+const dep=$('#dep');
+dep.value=store.get('bp-dep','2026-12-14');
+const done=store.get('bp-done',{}),booked=store.get('bp-book',{});
+function pd(s){const a=String(s).split('-').map(Number);return a.length===3&&a[0]?new Date(a[0],a[1]-1,a[2]):null}
+function addD(d,n){const x=new Date(d);x.setDate(x.getDate()+n);return x}
+const inR=(d,a,b)=>d>=a&&d<=b, D=(y,m,d)=>new Date(y,m-1,d);
+const fmt=d=>d.toLocaleDateString(T().locale,{weekday:'short',day:'numeric',month:'short'});
+
+function flags(r,d){
+ if(!r||!d)return[];
+ const md=(d.getMonth()+1)*100+d.getDate(),wd=d.getDay(),o=[];
+ if(!inR(d,D(2026,11,1),D(2027,1,31))&&['basilica','vorosmarty','gozsdu','obuda','tram'].includes(r))return[['warn','season']];
+ if(r==='gmh')o.push([1225,1226,101].includes(md)?['bad','gmhHol']:wd===0?['warn','gmhSun']:wd===6?['warn','gmhSat']:['ok','gmhOpen']);
+ if(r==='szimpla')o.push([1223,1224,1225,1226,1231].includes(md)?['bad','szC']:wd===0?['ok','szSun']:['ok','szO']);
+ if(r==='gozsdu')o.push(inR(d,D(2026,12,4),D(2026,12,23))?['ok','gozY']:['bad','gozN']);
+ if(r==='obuda')o.push(inR(d,D(2026,11,27),D(2026,12,23))?['ok','obY']:['bad','obN']);
+ if(r==='basilica')o.push(inR(d,D(2026,11,13),D(2027,1,1))?['ok','basY']:['bad','mktN']);
+ if(r==='vorosmarty')o.push(inR(d,D(2026,11,13),D(2026,12,31))?['ok','vorY']:['bad','mktN']);
+ if(r==='tram')o.push(!inR(d,D(2026,11,27),D(2027,1,6))?['bad','trN']:(md===1224||md===1231)?['warn','trH']:['ok','trY']);
+ if(r==='szechenyi'){if([1225,1226,101].includes(md))o.push(['warn','szeH']);else if(inR(d,D(2026,12,21),D(2027,1,3)))o.push(['warn','szeS']);if(wd===5)o.push(['ok','szeF']);else if(wd===0||wd===6)o.push(['ok','szeW'])}
+ if(r==='bastion')o.push(inR(d,D(2026,12,24),D(2027,1,1))?['warn','baH']:['ok','baF']);
+ if(r==='rink')o.push(['warn','rink']);
+ if(r==='szentendre')o.push(['warn','szent']);
+ return o;
+}
+function km(a,b){const t=Math.PI/180,dl=(b.lat-a.lat)*t,dn=(b.lon-a.lon)*t;const h=Math.sin(dl/2)**2+Math.cos(a.lat*t)*Math.cos(b.lat*t)*Math.sin(dn/2)**2;return 12742*Math.asin(Math.sqrt(h))}
+const gm=p=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.q||p.n+' Budapest');
+const dir=(a,b)=>'https://www.google.com/maps/dir/?api=1&origin='+a.lat+','+a.lon+'&destination='+b.lat+','+b.lon+'&travelmode=walking';
+const chip=t=>`<span class="chip ${t}">${T()[t]}</span>`;
+
+function renderDays(){
+ const s=pd(dep.value),t=T();
+ $('#days').innerHTML=DAYS.map((d,i)=>{
+  const date=s?addD(s,i):null;let prev=null;
+  const li=d.items.map((it,j)=>{
+   const id='d'+i+'i'+j,p=it.p?P[it.p]:null,nm=X2(it.n);
+   let leg='';
+   if(p&&prev&&!p.off&&!prev.off){const k=km(prev,p)*1.3;if(k<2.2)leg=`<p class="leg">${t.walk(Math.max(2,Math.round(k/4.8*60)))} ${chip('e')}</p>`}
+   if(it.go)leg=`<p class="leg">${t.how}${esc(X2(it.go))}</p>`+leg;
+   if(p)prev=p;
+   const fl=flags(it.r,date).map(f=>`<span class="fl ${f[0]}">${esc(t.f[f[1]])}</span>`).join('');
+   const cst=it.cost?`<dt>${t.cost}</dt><dd>${esc(lang==='ar'?it.cost[2]:it.cost[1])} ${chip(it.cost[0])}</dd>`:'';
+   const hr=it.hrs?`<dt>${t.hrs}</dt><dd>${esc(lang==='ar'?it.hrs[2]:it.hrs[1])} ${chip(it.hrs[0])}</dd>`:'';
+   const bk=it.book?`<dt>${t.book}</dt><dd>${t.bookY}</dd>`:'';
+   const links=[p?`<a class="btn" href="${gm(p)}" target="_blank" rel="noopener">${t.photos}</a>`:'',it.st?`<button data-st="${it.st}">${t.story}</button>`:'',...(it.links||[]).map(l=>`<a class="btn" href="${esc(l[2])}" target="_blank" rel="noopener">${esc(lang==='ar'?l[1]:l[0])}</a>`)].join('');
+   return `<li class="it${done[id]?' done':''}" id="${id}"><div class="tm">${esc(it.tm)}<small>${t.sug}</small></div><div>
+    <div class="ih"><input type="checkbox" data-id="${id}" aria-label="${esc(t.mark(nm))}" ${done[id]?'checked':''}><h3>${esc(nm)}</h3></div>
+    <p class="note">${esc(X2(it.note))}</p>${fl?`<div class="flags">${fl}</div>`:''}${leg}
+    <details><summary>${t.det}</summary><dl class="facts">${cst}${hr}${bk}</dl><div class="links">${links}</div></details>
+   </div></li>`}).join('');
+  return `<section class="band day" id="day${i+1}" style="--dc:${d.c}"><div class="wrap">
+   <div class="dhead"><div><div class="dnum">${t.day} ${i+1}</div><h2>${esc(X2(d.t))}</h2><div class="ddate">${date?fmt(date):t.nodate}</div></div>
+   <svg class="stamp" aria-hidden="true"><use href="#${d.s}"/></svg></div>
+   <ol class="tl">${li}</ol>${d.tw?`<div class="tweak"><b>${t.tweak}</b> ${X2(d.tw)}</div>`:''}
+  </div></section>`}).join('');
+}
+function countdown(){
+ const s=pd(dep.value),now=new Date(),t=T();now.setHours(0,0,0,0);
+ $('#depnote').textContent=store.get('bp-dep',null)?'':t.ex;
+ if(!s){$('#cd').textContent='–';$('#cdl').textContent=t.setd;return}
+ const n=Math.round((s-now)/864e5);
+ if(n>0){$('#cd').textContent=n;$('#cdl').textContent=t.cd(n)}
+ else if(n>-7){$('#cd').textContent=t.day+' '+(1-n);$('#cdl').textContent=t.during}
+ else{$('#cd').textContent='✓';$('#cdl').textContent=t.fin}
+}
+
+let mapDay=0,sel=null;
+const all=[];DAYS.forEach((d,i)=>d.items.forEach(it=>{if(it.p&&!all.find(a=>a.k===it.p))all.push({k:it.p,day:i})}));
+$('#nstops').textContent=all.filter(a=>a.k!=='base').length;
+function renderFilt(){const t=T();$('#filt').setAttribute('aria-label',t.showDay);$('#filt').innerHTML=`<button data-d="0" aria-pressed="${mapDay===0}">${t.all}</button>`+DAYS.map((d,i)=>`<button data-d="${i+1}" aria-pressed="${mapDay===i+1}">${t.day} ${i+1}</button>`).join('')}
+const RIV=[[47.556,19.046],[47.545,19.049],[47.533,19.0505],[47.522,19.0485],[47.513,19.0458],[47.507,19.0418],[47.502,19.0422],[47.4985,19.0436],[47.492,19.0475],[47.4855,19.0556],[47.479,19.063],[47.470,19.069]];
+const BR=[[[47.4990,19.0405],[47.4989,19.0466],''],[[47.4917,19.0447],[47.4933,19.0510],''],[[47.4842,19.0527],[47.4868,19.0585],'lib'],[[47.5133,19.0412],[47.5125,19.0505],'mar']];
+function drawMap(){
+ const s=$('#msvg'),W=s.clientWidth,H=s.clientHeight,t=T();if(!W||!H)return;
+ const pts=Object.values(P).filter(p=>!p.off),k=Math.cos(47.5*Math.PI/180);
+ const la0=Math.min(...pts.map(p=>p.lat)),la1=Math.max(...pts.map(p=>p.lat)),lo0=Math.min(...pts.map(p=>p.lon)),lo1=Math.max(...pts.map(p=>p.lon));
+ const pad=W<520?28:44,sc=Math.min((W-2*pad)/((lo1-lo0)*k),(H-2*pad-20)/(la1-la0));
+ const cx=(lo0+lo1)/2,cy=(la0+la1)/2+0.0012;
+ const X=lon=>W/2+(lon-cx)*k*sc,Y=lat=>H/2-(lat-cy)*sc;
+ const big=W<520?30:44,bf=lang==='ar'?'var(--fd)':'Gloock,serif';
+ let h=`<rect class="m-bg" width="${W}" height="${H}"/>`;
+ h+=`<polyline points="${RIV.map(p=>X(p[1]).toFixed(1)+','+Y(p[0]).toFixed(1)).join(' ')}" class="m-riv" fill="none" stroke-width="${(0.0030*sc).toFixed(1)}" stroke-linejoin="round" stroke-linecap="round"/>`;
+ h+=`<ellipse cx="${X(19.0493)}" cy="${Y(47.5222)}" rx="${(0.0022*k*sc).toFixed(1)}" ry="${(0.0085*sc).toFixed(1)}" transform="rotate(8 ${X(19.0493)} ${Y(47.5222)})" class="m-isl"/>`;
+ BR.forEach(b=>{h+=`<line x1="${X(b[0][1])}" y1="${Y(b[0][0])}" x2="${X(b[1][1])}" y2="${Y(b[1][0])}" class="m-br" stroke-width="3"/>`;if(b[2]&&W>=520)h+=`<text x="${X(b[0][1])-6-t[b[2]].length*3.7}" y="${Y(b[0][0])+16}" text-anchor="middle" class="m-lb">${t[b[2]]}</text>`});
+ const rx=X(19.0485),ly=Y(47.523);h+=`<text x="${rx-big*1.75}" y="${ly}" text-anchor="middle" class="m-big" style="font:400 ${big}px ${bf};stroke-width:0">${t.buda}</text><text x="${rx+big*2}" y="${ly}" text-anchor="middle" class="m-big" style="font:400 ${big}px ${bf};stroke-width:0">${t.pest}</text>`;
+ const sh=mapDay?DAYS[mapDay-1].items.filter(it=>it.p).map(it=>it.p):all.map(a=>a.k);
+ if(mapDay){h+=`<polyline points="${sh.filter(kk=>!P[kk].off).map(kk=>X(P[kk].lon)+','+Y(P[kk].lat)).join(' ')}" fill="none" stroke="${DAYS[mapDay-1].c}" stroke-width="3" stroke-dasharray="7 6"/>`}
+ if(sh.includes('szentendre')){const sz=DAYS.findIndex(d=>d.items.some(it=>it.p==='szentendre')),sx=X(19.056);h+=`<g class="mk" data-k="szentendre" tabindex="0" role="button" aria-label="${esc(t.szn)}"><path d="M${sx} 14l-10 14h20Z" fill="${DAYS[sz].c}"/><text x="${sx+16+t.szn.length*3.7}" y="26" text-anchor="middle" fill="currentColor">${esc(t.szn)}</text></g>`}
+ sh.forEach((kk,i)=>{const p=P[kk];if(p.off)return;const dI=mapDay?mapDay-1:all.find(a=>a.k===kk).day,c=DAYS[dI].c,x=X(p.lon),y=Y(p.lat),on=sel===kk,lb=pn(kk).split(' (')[0],lw=lb.length*7.4,lx=x>W*.62?x-20-lw/2:x+20+lw/2;
+  h+=`<g class="mk" data-k="${kk}" tabindex="0" role="button" aria-label="${esc(pn(kk))}"><circle cx="${x}" cy="${y}" r="${on?16:12}" fill="${c}" class="m-ring" stroke-width="3"/><text x="${x}" y="${y+4.5}" text-anchor="middle" fill="#fff" style="stroke-width:0;font-size:12px">${mapDay?i+1:dI+1}</text>${on?`<text x="${lx}" y="${y+5}" text-anchor="middle" fill="currentColor">${esc(lb)}</text>`:''}</g>`});
+ s.innerHTML=h;s.setAttribute('aria-label',t.mapL);
+}
+function panel(){
+ const el=$('#panel'),t=T();
+ const list=mapDay?DAYS[mapDay-1].items.filter(it=>it.p).map(it=>it.p):all.map(a=>a.k);
+ let top;
+ if(sel){const p=P[sel],dI=all.find(a=>a.k===sel).day,i=list.indexOf(sel),pk=i>0?list[i-1]:null,st=Object.keys(STORIES).find(k=>STORIES[k].p===sel);
+  top=`<h3>${esc(pn(sel))}</h3><div class="meta">${t.day} ${dI+1}: ${esc(X2(DAYS[dI].t))}</div><div class="acts"><a class="btn" href="${gm(p)}" target="_blank" rel="noopener">${t.open}</a>${pk&&!P[pk].off&&!p.off?`<a class="btn" href="${dir(P[pk],p)}" target="_blank" rel="noopener">${esc(t.from(pn(pk).split(' (')[0].split('،')[0].split(',')[0]))}</a>`:''}${st?`<button data-st="${st}">${t.story}</button>`:''}</div>`}
+ else top=`<h3>${mapDay?esc(t.day+' '+mapDay+': '+X2(DAYS[mapDay-1].t)):t.allStops}</h3><div class="meta">${t.tap}</div>`;
+ el.innerHTML=top+`<ol class="plist">${list.map(kk=>{const d=all.find(a=>a.k===kk).day;return `<li><span class="dot" style="background:${DAYS[mapDay?mapDay-1:d].c}">${mapDay?list.indexOf(kk)+1:d+1}</span><button data-k="${kk}">${esc(pn(kk))}</button></li>`}).join('')}</ol>`;
+}
+function pick(k){sel=k;drawMap();panel()}
+
+function renderStories(){
+ $('#strow').innerHTML=Object.entries(STORIES).map(([k,s])=>{const x=s[lang];return `<button class="sc" data-st="${k}"><div class="pic" style="background:${s.c}"><svg aria-hidden="true"><use href="#${s.s}"/></svg></div><div class="tx"><h3>${esc(x.t)}</h3><p>${esc(x.k)}</p></div></button>`}).join('');
+}
+let openK=null;
+function storyHTML(k){const s=STORIES[k],x=s[lang],p=P[s.p],t=T();
+ return `<div class="dpic" style="background:${s.c}"><svg aria-hidden="true" style="color:#fff"><use href="#${s.s}"/></svg><div><div style="font-weight:600;opacity:.85">${esc(x.k)}</div><h2 id="dt" style="font-size:clamp(28px,5vw,44px)">${esc(x.t)}</h2></div></div>
+ <div class="dbody"><p style="font-size:18px">${esc(x.lede)}</p><h4>${t.why}</h4><p>${esc(x.why)}</p><h4>${t.look}</h4><p>${esc(x.look)}</p><h4>${t.photo}</h4><p>${esc(x.photo)}</p><h4>${t.hist}</h4><p>${esc(x.hist)}</p><h4>${t.prac} ${chip('v')}</h4><p>${esc(x.prac)}</p>
+ <div class="links"><a class="btn" href="${gm(p)}" target="_blank" rel="noopener">${t.gmfull}</a><button data-map="${s.p}">${t.showmap}</button></div></div>`}
+function openStory(k){if(!STORIES[k])return;openK=k;$('#dc').innerHTML=storyHTML(k);const d=$('#dlg');if(d.showModal){try{d.showModal()}catch(e){d.setAttribute('open','')}}else d.setAttribute('open','');$('#dlg').scrollTop=0}
+function closeDlg(){const d=$('#dlg');if(d.close)d.close();else d.removeAttribute('open');openK=null}
+
+function bookList(){const o=[];DAYS.forEach(d=>d.items.forEach(it=>{if(it.book)o.push(X2(it.book))}));return o.concat(T().extra)}
+function renderBook(){$('#book').innerHTML=bookList().map((b,i)=>`<li><input type="checkbox" id="bk${i}" ${booked[i]?'checked':''} data-b="${i}"><label for="bk${i}">${esc(b)}</label></li>`).join('')}
+function progress(){const tot=DAYS.reduce((a,d)=>a+d.items.length,0),n=Object.values(done).filter(Boolean).length,b=Object.values(booked).filter(Boolean).length;$('#pg').style.width=Math.round(n/tot*100)+'%';$('#pgt').textContent=T().prog(n,tot,b,bookList().length)}
+
+function hero(){
+ let a='',w='',r='',sn='',seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+ for(let x=448;x<1236;x+=18){if(x>782&&x<918)continue;a+=`<path d="M${x} 455 ${x+5} ${436-rnd()*8} ${x+10} 455Z"/>`}
+ for(let row=0;row<2;row++)for(let x=452;x<1230;x+=14){if(rnd()<.72)w+=`<rect x="${x}" y="${468+row*24}" width="5" height="10" opacity="${(.45+rnd()*.55).toFixed(2)}"/>`}
+ for(let x=470;x<1220;x+=26){r+=`<rect x="${x}" y="${532+rnd()*40}" width="${3+rnd()*6}" height="${20+rnd()*60}" rx="2"/>`}
+ const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ for(let i=0;i<70;i++){const x=rnd()*1600,y=rnd()*760,rr=1.2+rnd()*2.6,du=(9+rnd()*14).toFixed(1),de=(-rnd()*20).toFixed(1);sn+=`<circle class="flake" cx="${x.toFixed(0)}" cy="${still?y.toFixed(0):(y-760).toFixed(0)}" r="${rr.toFixed(1)}" opacity="${(.4+rnd()*.5).toFixed(2)}" style="animation-duration:${du}s;animation-delay:${de}s"/>`}
+ $('#pins').innerHTML=a;$('#wins').innerHTML=w;$('#refl').innerHTML=r;$('#snow').innerHTML=sn;
+}
+
+function applyLang(){
+ const t=T(),root=document.documentElement;
+ root.lang=lang;root.dir=lang==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-t]').forEach(e=>{const k=e.dataset.t,v=lang==='ar'?AR[k]:EN[k];if(v!=null)e.innerHTML=v});
+ $('#lang').textContent=t.btn;$('#lang').setAttribute('lang',lang==='ar'?'en':'ar');
+ $('#hero').setAttribute('aria-label',t.hero);$('#dx').textContent=t.close;
+ countdown();renderDays();renderFilt();renderStories();renderBook();progress();panel();drawMap();
+ if(openK)$('#dc').innerHTML=storyHTML(openK);
+}
+
+document.addEventListener('click',e=>{
+ if(e.target.closest('#lang')){lang=lang==='ar'?'en':'ar';store.set('bp-lang',lang);applyLang();return}
+ const st=e.target.closest('[data-st]');if(st){openStory(st.dataset.st);return}
+ const mp=e.target.closest('[data-map]');if(mp){closeDlg();mapDay=0;renderFilt();pick(mp.dataset.map);$('#map').scrollIntoView();return}
+ const mk=e.target.closest('[data-k]');if(mk){pick(mk.dataset.k);return}
+ const f=e.target.closest('#filt button');if(f){mapDay=+f.dataset.d;sel=null;renderFilt();drawMap();panel();return}
+ if(e.target.id==='dx'||e.target.id==='dlg')closeDlg();
+});
+document.addEventListener('keydown',e=>{const mk=e.target.closest&&e.target.closest('g.mk');if(mk&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(mk.dataset.k)}});
+$('#dlg').addEventListener('close',()=>{openK=null});
+document.addEventListener('change',e=>{
+ const t=e.target;
+ if(t.dataset.id){done[t.dataset.id]=t.checked;store.set('bp-done',done);t.closest('.it').classList.toggle('done',t.checked);progress()}
+ if(t.dataset.b!==undefined&&t.type==='checkbox'){booked[t.dataset.b]=t.checked;store.set('bp-book',booked);progress()}
+ if(t.id==='dep'){store.set('bp-dep',t.value);countdown();renderDays()}
+});
+const sr=$('#strow'),sgn=()=>document.documentElement.dir==='rtl'?-1:1;
+$('#stp').onclick=()=>sr.scrollBy({left:-sr.clientWidth*.8*sgn(),behavior:'smooth'});
+$('#stn').onclick=()=>sr.scrollBy({left:sr.clientWidth*.8*sgn(),behavior:'smooth'});
+sr.addEventListener('keydown',e=>{if(e.key==='ArrowRight')sr.scrollBy({left:300});if(e.key==='ArrowLeft')sr.scrollBy({left:-300})});
+
+hero();applyLang();
+const mro=new ResizeObserver(drawMap);mro.observe($('#mapfig'));
+}
+</script>
+</body>
+</html>
